@@ -121,6 +121,28 @@ const portfolioItems = [
     igUrl: "https://www.instagram.com/aftereatsleep/p/BSYiklMjseA/"
   },
   {
+    src: "assets/images/portrait-urban-streetwear-1.png",
+    category: "event",
+    catLabel: { en: "Portrait & Event", id: "Potret & Acara" },
+    title: { en: "Urban Streetwear — Concrete Steps", id: "Streetwear Urban — Bab 1" },
+    desc: {
+      en: "Editorial duo portrait in dark streetwear posed against a sunlit graffiti mural.",
+      id: "Potret editorial streetwear di tangga beton berlatar mural grafiti."
+    },
+    igUrl: "https://www.instagram.com/p/BHHEqUpAqZ0/"
+  },
+  {
+    src: "assets/images/portrait-urban-streetwear-2.png",
+    category: "event",
+    catLabel: { en: "Portrait & Event", id: "Potret & Acara" },
+    title: { en: "Urban Streetwear — Graffiti Alley", id: "Streetwear Urban — Bab 2" },
+    desc: {
+      en: "Moody street-art editorial portrait framed with shallow foreground bokeh.",
+      id: "Potret editorial lorong grafiti dengan komposisi bokeh latar depan."
+    },
+    igUrl: "https://www.instagram.com/p/BHHTYIzg6em/"
+  },
+  {
     src: "assets/images/wedding-golden-hour.png",
     category: "wedding",
     catLabel: { en: "Wedding", id: "Pernikahan" },
@@ -483,7 +505,7 @@ const translations = {
     metric_4: "Full-Time, Retainer & Project",
     work_eyebrow: "CURATED FROM @AFTEREATSLEEP",
     work_title: "Selected Visual Works",
-    filter_all: "All (16)",
+    filter_all: "All (18)",
     filter_food: "Food & Commercial",
     filter_event: "Portrait & Event",
     filter_wedding: "Wedding",
@@ -560,7 +582,7 @@ const translations = {
     metric_4: "Full-Time, Retainer & Proyek",
     work_eyebrow: "KURASI DARI @AFTEREATSLEEP",
     work_title: "Karya Visual Pilihan",
-    filter_all: "Semua (16)",
+    filter_all: "Semua (18)",
     filter_food: "Kuliner & Komersial",
     filter_event: "Potret & Acara",
     filter_wedding: "Pernikahan",
