@@ -11,6 +11,9 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
   <!-- Sticky Navigation -->
   <header class="navbar">
     <div class="container nav-inner">
@@ -53,11 +56,16 @@
         </div>
 
         <div class="hero-feature">
-          <div class="hero-photo-frame">
-            <img src="assets/images/food-espresso-tamping.png" alt="Commercial espresso photography by Hidayatul" />
+          <div class="hero-photo-frame" id="heroSlider">
+            <img id="heroSlideImg" src="assets/images/food-espresso-tamping.png" alt="Commercial espresso photography by Hidayatul" />
+            <div class="hero-slider-controls">
+              <button type="button" class="hero-arrow" id="heroPrev" aria-label="Previous highlight">&#8249;</button>
+              <div class="hero-dots" id="heroDots" role="tablist" aria-label="Hero showcase slides"></div>
+              <button type="button" class="hero-arrow" id="heroNext" aria-label="Next highlight">&#8250;</button>
+            </div>
             <div class="hero-photo-caption">
-              <span class="tag" data-i18n="hero_img_tag">Featured Commercial Shot</span>
-              <p data-i18n="hero_img_cap">Barista Espresso Macro &mdash; Specialty Coffee Series</p>
+              <span class="tag" id="heroSlideTag" data-i18n="hero_img_tag">Featured Commercial Shot</span>
+              <p id="heroSlideCap" data-i18n="hero_img_cap">Barista Espresso Macro &mdash; Specialty Coffee Series</p>
             </div>
           </div>
         </div>
@@ -67,11 +75,11 @@
       <div class="container">
         <div class="metrics-strip">
           <div class="metric-item">
-            <span class="metric-value">10+</span>
+            <span class="metric-value" data-count="10" data-suffix="+">10+</span>
             <span class="metric-label" data-i18n="metric_1">Years in Photography &amp; Video</span>
           </div>
           <div class="metric-item">
-            <span class="metric-value">1,000+</span>
+            <span class="metric-value" data-count="1000" data-suffix="+">1,000+</span>
             <span class="metric-label" data-i18n="metric_2">Statistical Tables Processed</span>
           </div>
           <div class="metric-item">
@@ -106,6 +114,9 @@
         <div class="gallery-grid" id="galleryGrid">
           <!-- Cards populated cleanly via script.js for filtering, bilingual text, and lightbox -->
         </div>
+        <div class="gallery-more-wrap" id="galleryMoreWrap">
+          <button type="button" class="btn btn-outline" id="galleryMoreBtn"></button>
+        </div>
       </div>
     </section>
 
@@ -120,6 +131,7 @@
               Complete visual journeys grouped by the same couple&mdash;from prewedding and engagement portraits to akad nikah and reception.
             </p>
           </div>
+          <div class="couple-tabs" id="coupleTabs" role="tablist" aria-label="Couple story selector"></div>
         </div>
 
         <div class="couples-list" id="couplesList">
@@ -212,10 +224,16 @@
             <p class="eyebrow" data-i18n="srv_eyebrow">HOW WE CAN WORK TOGETHER</p>
             <h2 data-i18n="srv_title">Remote Roles &amp; Services</h2>
           </div>
+          <div class="role-matcher" id="roleMatcher" role="tablist" aria-label="Filter remote roles">
+            <button type="button" class="filter-btn active" data-role="all" data-i18n="role_all">All Tracks</button>
+            <button type="button" class="filter-btn" data-role="creative" data-i18n="role_creative">Creative &amp; Data Viz</button>
+            <button type="button" class="filter-btn" data-role="ops" data-i18n="role_ops">VA &amp; Data Ops</button>
+            <button type="button" class="filter-btn" data-role="sales" data-i18n="role_sales">Sales &amp; Outreach</button>
+          </div>
         </div>
 
-        <div class="services-grid">
-          <div class="service-card">
+        <div class="services-grid" id="servicesGrid">
+          <div class="service-card" data-role-card="creative">
             <span class="service-num">01</span>
             <h3 data-i18n="srv1_title">Data Visualization, Infographics &amp; Video</h3>
             <p data-i18n="srv1_desc">
@@ -224,9 +242,10 @@
             <div class="pill-list">
               <span>Premiere Pro</span><span>After Effects</span><span>CapCut</span><span>Photoshop</span><span>Canva</span>
             </div>
+            <a class="service-cta" href="mailto:hidayatmubtadiin@gmail.com?subject=Remote%20Inquiry%20%E2%80%94%20Creative%20%26%20Data%20Visualization" data-i18n="srv_inquire">Inquire for this role &rarr;</a>
           </div>
 
-          <div class="service-card">
+          <div class="service-card" data-role-card="ops">
             <span class="service-num">02</span>
             <h3 data-i18n="srv2_title">Virtual Assistant, Data Ops &amp; Chat Support</h3>
             <p data-i18n="srv2_desc">
@@ -235,9 +254,10 @@
             <div class="pill-list">
               <span>Excel</span><span>Google Sheets</span><span>Notion</span><span>Google Workspace</span><span>Data Cleaning</span>
             </div>
+            <a class="service-cta" href="mailto:hidayatmubtadiin@gmail.com?subject=Remote%20Inquiry%20%E2%80%94%20Virtual%20Assistant%20%26%20Data%20Ops" data-i18n="srv_inquire">Inquire for this role &rarr;</a>
           </div>
 
-          <div class="service-card">
+          <div class="service-card" data-role-card="sales">
             <span class="service-num">03</span>
             <h3 data-i18n="srv3_title">Sales Support, Lead Research &amp; Outreach</h3>
             <p data-i18n="srv3_desc">
@@ -246,6 +266,7 @@
             <div class="pill-list">
               <span>Lead Research</span><span>Appointment Setting</span><span>Client Handling</span><span>CRM Hygiene</span>
             </div>
+            <a class="service-cta" href="mailto:hidayatmubtadiin@gmail.com?subject=Remote%20Inquiry%20%E2%80%94%20Sales%20Support%20%26%20Outreach" data-i18n="srv_inquire">Inquire for this role &rarr;</a>
           </div>
         </div>
 
@@ -293,14 +314,19 @@
     </div>
   </footer>
 
-  <!-- Lightbox Modal -->
+  <!-- Lightbox Modal with Prev/Next Navigation -->
   <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
     <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close preview">&times;</button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous photo">&#8249;</button>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next photo">&#8250;</button>
     <div class="lightbox-content">
       <img id="lightboxImg" src="" alt="" />
       <div class="lightbox-meta">
         <div>
-          <span class="tag" id="lightboxCat"></span>
+          <div class="lightbox-top-meta">
+            <span class="tag" id="lightboxCat"></span>
+            <span class="lightbox-counter" id="lightboxCounter"></span>
+          </div>
           <h3 id="lightboxTitle"></h3>
           <p id="lightboxDesc"></p>
         </div>
@@ -308,6 +334,9 @@
       </div>
     </div>
   </div>
+
+  <!-- Back to Top Button -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">&uarr;</button>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 

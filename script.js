@@ -554,6 +554,29 @@ const coupleStories = [
   }
 ];
 
+const heroSlides = [
+  {
+    src: "assets/images/food-espresso-tamping.png",
+    tag: { en: "Coffee & Commercial", id: "Kopi & Komersial" },
+    cap: { en: "Barista Espresso Macro — Specialty Coffee Series", id: "Barista Espresso Macro — Seri Kopi Spesialti" }
+  },
+  {
+    src: "assets/images/event-wsatcc-concert.png",
+    tag: { en: "Live Concert & Event", id: "Konser & Acara Live" },
+    cap: { en: "WSATCC Live Stage — Dramatic Concert Lighting", id: "Konser Live WSATCC — Pencahayaan Panggung" }
+  },
+  {
+    src: "assets/couples/ulik-kevin-prewed-double-exposure.png",
+    tag: { en: "Creative Prewedding", id: "Prewedding Kreatif" },
+    cap: { en: "dr. Ulik & dr. Kevin — High-Key Double Exposure", id: "dr. Ulik & dr. Kevin — Potret Double Exposure" }
+  },
+  {
+    src: "assets/images/documentary-1000guru-volunteer.png",
+    tag: { en: "Documentary & NGO", id: "Dokumenter & Volunteer" },
+    cap: { en: "1000 Guru Sumsel — Volunteer Education Outreach", id: "1000 Guru Sumsel — Dokumentasi Volunteer" }
+  }
+];
+
 const videoItems = [
   {
     src: "assets/videos/trailer-desilia-fajar.mp4",
@@ -679,6 +702,14 @@ const translations = {
     vid_ig_audio: "IG (with audio) ↗",
     srv_eyebrow: "HOW WE CAN WORK TOGETHER",
     srv_title: "Remote Roles & Services",
+    role_all: "All Tracks",
+    role_creative: "Creative & Data Viz",
+    role_ops: "VA & Data Ops",
+    role_sales: "Sales & Outreach",
+    srv_inquire: "Inquire for this role →",
+    show_all_works: "Show All 28 Works ↓",
+    show_less_works: "Show Curated 9 ↑",
+    cpl_all_tab: "All Couples",
     srv1_title: "Data Visualization, Infographics & Video",
     srv1_desc:
       "Turning reports, spreadsheets, and brand briefs into clean infographics, digital books, motion graphics, and engaging short/long-form video edits.",
@@ -756,6 +787,14 @@ const translations = {
     vid_ig_audio: "IG (dengan audio) ↗",
     srv_eyebrow: "CARA KITA BEKERJA SAMA",
     srv_title: "Posisi Remote & Layanan",
+    role_all: "Semua Jalur",
+    role_creative: "Kreatif & Data Viz",
+    role_ops: "VA & Data Ops",
+    role_sales: "Sales & Outreach",
+    srv_inquire: "Tanyakan posisi ini →",
+    show_all_works: "Lihat Semua 28 Karya ↓",
+    show_less_works: "Ringkas ke 9 Pilihan ↑",
+    cpl_all_tab: "Semua Pasangan",
     srv1_title: "Visualisasi Data, Infografis & Video",
     srv1_desc:
       "Mengubah laporan, spreadsheet, dan brief brand menjadi infografis bersih, buku digital, motion graphics, serta video pendek maupun panjang.",
@@ -781,16 +820,68 @@ const translations = {
 
 let currentLang = "en";
 let currentFilter = "all";
+let showAllGallery = false;
+let currentCoupleTab = "all";
+let currentHeroSlide = 0;
+let heroTimer = null;
+let lightboxList = [];
+let lightboxIndex = 0;
 
 const galleryGrid = document.getElementById("galleryGrid");
+const galleryMoreWrap = document.getElementById("galleryMoreWrap");
+const galleryMoreBtn = document.getElementById("galleryMoreBtn");
+const coupleTabs = document.getElementById("coupleTabs");
 const couplesList = document.getElementById("couplesList");
 const videoGrid = document.getElementById("videoGrid");
 const lightbox = document.getElementById("lightbox");
 const lightboxImg = document.getElementById("lightboxImg");
 const lightboxCat = document.getElementById("lightboxCat");
+const lightboxCounter = document.getElementById("lightboxCounter");
 const lightboxTitle = document.getElementById("lightboxTitle");
 const lightboxDesc = document.getElementById("lightboxDesc");
 const lightboxLink = document.getElementById("lightboxLink");
+
+function renderHeroSlide(index) {
+  currentHeroSlide = (index + heroSlides.length) % heroSlides.length;
+  const slide = heroSlides[currentHeroSlide];
+  const img = document.getElementById("heroSlideImg");
+  const tag = document.getElementById("heroSlideTag");
+  const cap = document.getElementById("heroSlideCap");
+  if (!img) return;
+  img.classList.add("is-fading");
+  setTimeout(() => {
+    img.src = slide.src;
+    img.alt = slide.cap[currentLang];
+    if (tag) tag.textContent = slide.tag[currentLang];
+    if (cap) cap.textContent = slide.cap[currentLang];
+    img.classList.remove("is-fading");
+  }, 150);
+  document.querySelectorAll(".hero-dot").forEach((d, i) => {
+    d.classList.toggle("active", i === currentHeroSlide);
+  });
+}
+
+function initHeroSlider() {
+  const dotsWrap = document.getElementById("heroDots");
+  const slider = document.getElementById("heroSlider");
+  if (!dotsWrap || !slider) return;
+  dotsWrap.innerHTML = heroSlides
+    .map((_, i) => `<button type="button" class="hero-dot${i === 0 ? " active" : ""}" data-slide="${i}" aria-label="Slide ${i + 1}"></button>`)
+    .join("");
+  dotsWrap.querySelectorAll(".hero-dot").forEach((dot) => {
+    dot.addEventListener("click", () => renderHeroSlide(Number(dot.dataset.slide)));
+  });
+  document.getElementById("heroPrev")?.addEventListener("click", () => renderHeroSlide(currentHeroSlide - 1));
+  document.getElementById("heroNext")?.addEventListener("click", () => renderHeroSlide(currentHeroSlide + 1));
+
+  const startAuto = () => {
+    clearInterval(heroTimer);
+    heroTimer = setInterval(() => renderHeroSlide(currentHeroSlide + 1), 4800);
+  };
+  slider.addEventListener("mouseenter", () => clearInterval(heroTimer));
+  slider.addEventListener("mouseleave", startAuto);
+  startAuto();
+}
 
 function renderGallery() {
   const filtered =
@@ -798,10 +889,13 @@ function renderGallery() {
       ? portfolioItems
       : portfolioItems.filter((item) => item.category === currentFilter);
 
-  galleryGrid.innerHTML = filtered
+  const visibleItems =
+    currentFilter === "all" && !showAllGallery ? filtered.slice(0, 9) : filtered;
+
+  galleryGrid.innerHTML = visibleItems
     .map(
-      (item) => `
-      <article class="gallery-card" data-index="${portfolioItems.indexOf(item)}" tabindex="0" role="button" aria-label="${item.title[currentLang]}">
+      (item, idx) => `
+      <article class="gallery-card" data-fidx="${idx}" tabindex="0" role="button" aria-label="${item.title[currentLang]}">
         <div class="gallery-thumb">
           <img src="${item.src}" alt="${item.title[currentLang]}" loading="lazy" />
         </div>
@@ -815,8 +909,27 @@ function renderGallery() {
     )
     .join("");
 
+  if (galleryMoreWrap && galleryMoreBtn) {
+    if (currentFilter === "all" && filtered.length > 9) {
+      galleryMoreWrap.style.display = "flex";
+      galleryMoreBtn.textContent = showAllGallery
+        ? translations[currentLang].show_less_works
+        : translations[currentLang].show_all_works;
+    } else {
+      galleryMoreWrap.style.display = "none";
+    }
+  }
+
+  const lbSlides = filtered.map((item) => ({
+    src: item.src,
+    cat: item.catLabel[currentLang],
+    title: item.title[currentLang],
+    desc: item.desc[currentLang],
+    igUrl: item.igUrl
+  }));
+
   document.querySelectorAll(".gallery-card").forEach((card) => {
-    const open = () => openLightbox(Number(card.dataset.index));
+    const open = () => openLightboxSeries(lbSlides, Number(card.dataset.fidx));
     card.addEventListener("click", open);
     card.addEventListener("keydown", (e) => {
       if (e.key === "Enter" || e.key === " ") {
@@ -829,9 +942,30 @@ function renderGallery() {
 
 function renderCouples() {
   if (!couplesList) return;
-  couplesList.innerHTML = coupleStories
+  if (coupleTabs) {
+    coupleTabs.innerHTML = [
+      `<button type="button" class="filter-btn${currentCoupleTab === "all" ? " active" : ""}" data-ctab="all">${translations[currentLang].cpl_all_tab}</button>`,
+      ...coupleStories.map(
+        (c, i) =>
+          `<button type="button" class="filter-btn${currentCoupleTab === String(i) ? " active" : ""}" data-ctab="${i}">${c.name}</button>`
+      )
+    ].join("");
+    coupleTabs.querySelectorAll("[data-ctab]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        currentCoupleTab = btn.dataset.ctab;
+        renderCouples();
+      });
+    });
+  }
+
+  const visibleCouples =
+    currentCoupleTab === "all"
+      ? coupleStories.map((c, i) => ({ couple: c, cIdx: i }))
+      : [{ couple: coupleStories[Number(currentCoupleTab)], cIdx: Number(currentCoupleTab) }];
+
+  couplesList.innerHTML = visibleCouples
     .map(
-      (couple, cIdx) => `
+      ({ couple, cIdx }) => `
       <article class="couple-album">
         <div class="couple-header">
           <div class="couple-title-wrap">
@@ -864,14 +998,14 @@ function renderCouples() {
   couplesList.querySelectorAll(".couple-photo-card").forEach((card) => {
     const open = () => {
       const couple = coupleStories[Number(card.dataset.couple)];
-      const photo = couple.photos[Number(card.dataset.photo)];
-      openLightboxData({
+      const slides = couple.photos.map((photo) => ({
         src: photo.src,
         cat: `${couple.name} • ${photo.stageLabel[currentLang]}`,
         title: `${couple.name} (${couple.year})`,
         desc: photo.desc[currentLang],
         igUrl: photo.igUrl
-      });
+      }));
+      openLightboxSeries(slides, Number(card.dataset.photo));
     };
     card.addEventListener("click", open);
     card.addEventListener("keydown", (e) => {
@@ -917,28 +1051,25 @@ function renderVideos() {
   });
 }
 
-function openLightboxData({ src, cat, title, desc, igUrl }) {
-  lightboxImg.src = src;
-  lightboxImg.alt = title;
-  lightboxCat.textContent = cat;
-  lightboxTitle.textContent = title;
-  lightboxDesc.textContent = desc;
-  lightboxLink.href = igUrl;
+function showLightboxAt(index) {
+  if (!lightboxList.length) return;
+  lightboxIndex = (index + lightboxList.length) % lightboxList.length;
+  const item = lightboxList[lightboxIndex];
+  lightboxImg.src = item.src;
+  lightboxImg.alt = item.title;
+  lightboxCat.textContent = item.cat;
+  if (lightboxCounter) lightboxCounter.textContent = `${lightboxIndex + 1} / ${lightboxList.length}`;
+  lightboxTitle.textContent = item.title;
+  lightboxDesc.textContent = item.desc;
+  lightboxLink.href = item.igUrl;
+}
+
+function openLightboxSeries(slides, startIndex) {
+  lightboxList = slides;
+  showLightboxAt(startIndex);
   lightbox.classList.add("open");
   lightbox.setAttribute("aria-hidden", "false");
   document.body.style.overflow = "hidden";
-}
-
-function openLightbox(index) {
-  const item = portfolioItems[index];
-  if (!item) return;
-  openLightboxData({
-    src: item.src,
-    cat: item.catLabel[currentLang],
-    title: item.title[currentLang],
-    desc: item.desc[currentLang],
-    igUrl: item.igUrl
-  });
 }
 
 function closeLightbox() {
@@ -959,6 +1090,7 @@ function applyLanguage(lang) {
   document.querySelectorAll(".lang-btn").forEach((btn) => {
     btn.classList.toggle("active", btn.dataset.lang === lang);
   });
+  renderHeroSlide(currentHeroSlide);
   renderGallery();
   renderCouples();
   renderVideos();
@@ -968,21 +1100,117 @@ document.querySelectorAll(".lang-btn").forEach((btn) => {
   btn.addEventListener("click", () => applyLanguage(btn.dataset.lang));
 });
 
-document.querySelectorAll(".filter-btn").forEach((btn) => {
+document.querySelectorAll(".filter-bar .filter-btn").forEach((btn) => {
   btn.addEventListener("click", () => {
     currentFilter = btn.dataset.filter;
-    document.querySelectorAll(".filter-btn").forEach((b) => b.classList.remove("active"));
+    document.querySelectorAll(".filter-bar .filter-btn").forEach((b) => b.classList.remove("active"));
     btn.classList.add("active");
     renderGallery();
   });
 });
 
+galleryMoreBtn?.addEventListener("click", () => {
+  showAllGallery = !showAllGallery;
+  renderGallery();
+});
+
+// Interactive Role Matcher in Services
+document.querySelectorAll("#roleMatcher .filter-btn").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    const role = btn.dataset.role;
+    document.querySelectorAll("#roleMatcher .filter-btn").forEach((b) => b.classList.remove("active"));
+    btn.classList.add("active");
+    document.querySelectorAll("[data-role-card]").forEach((card) => {
+      const match = card.dataset.roleCard === role;
+      card.classList.toggle("is-highlighted", role !== "all" && match);
+      card.classList.toggle("is-dimmed", role !== "all" && !match);
+    });
+  });
+});
+
+// Lightbox navigation (buttons, keyboard, touch swipe)
 document.getElementById("lightboxClose").addEventListener("click", closeLightbox);
+document.getElementById("lightboxPrev")?.addEventListener("click", () => showLightboxAt(lightboxIndex - 1));
+document.getElementById("lightboxNext")?.addEventListener("click", () => showLightboxAt(lightboxIndex + 1));
 lightbox.addEventListener("click", (e) => {
   if (e.target === lightbox) closeLightbox();
 });
 document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape" && lightbox.classList.contains("open")) closeLightbox();
+  if (!lightbox.classList.contains("open")) return;
+  if (e.key === "Escape") closeLightbox();
+  if (e.key === "ArrowLeft") showLightboxAt(lightboxIndex - 1);
+  if (e.key === "ArrowRight") showLightboxAt(lightboxIndex + 1);
+});
+
+let touchStartX = 0;
+lightbox.addEventListener("touchstart", (e) => {
+  touchStartX = e.changedTouches[0].screenX;
+}, { passive: true });
+lightbox.addEventListener("touchend", (e) => {
+  const dx = e.changedTouches[0].screenX - touchStartX;
+  if (Math.abs(dx) > 45) {
+    showLightboxAt(dx > 0 ? lightboxIndex - 1 : lightboxIndex + 1);
+  }
+}, { passive: true });
+
+// Scroll progress bar, active nav highlight, back-to-top
+const scrollProgress = document.getElementById("scrollProgress");
+const backToTop = document.getElementById("backToTop");
+const navAnchors = document.querySelectorAll(".nav-links a");
+const trackedSections = ["work", "couples", "featured", "video", "services", "contact"]
+  .map((id) => document.getElementById(id))
+  .filter(Boolean);
+
+window.addEventListener("scroll", () => {
+  const scrollTop = window.scrollY;
+  const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+  if (scrollProgress && docHeight > 0) {
+    scrollProgress.style.width = `${Math.min(100, (scrollTop / docHeight) * 100)}%`;
+  }
+  backToTop?.classList.toggle("visible", scrollTop > 420);
+
+  let activeId = "";
+  trackedSections.forEach((sec) => {
+    if (scrollTop >= sec.offsetTop - 140) activeId = sec.id;
+  });
+  navAnchors.forEach((a) => {
+    a.classList.toggle("active", a.getAttribute("href") === `#${activeId}`);
+  });
+}, { passive: true });
+
+backToTop?.addEventListener("click", () => {
+  window.scrollTo({ top: 0, behavior: "smooth" });
+});
+
+// Scroll reveal & metric count-up
+const revealObserver = new IntersectionObserver(
+  (entries) => {
+    entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add("in-view");
+      if (entry.target.hasAttribute("data-count")) {
+        const target = Number(entry.target.dataset.count);
+        const suffix = entry.target.dataset.suffix || "";
+        const duration = 900;
+        const start = performance.now();
+        const step = (now) => {
+          const p = Math.min(1, (now - start) / duration);
+          const eased = 1 - Math.pow(1 - p, 3);
+          const val = Math.round(target * eased);
+          entry.target.textContent = `${val.toLocaleString("en-US")}${suffix}`;
+          if (p < 1) requestAnimationFrame(step);
+        };
+        requestAnimationFrame(step);
+      }
+      revealObserver.unobserve(entry.target);
+    });
+  },
+  { threshold: 0.14 }
+);
+
+document.querySelectorAll(".section, .case-card, .service-card, [data-count]").forEach((el) => {
+  if (!el.hasAttribute("data-count")) el.classList.add("reveal");
+  revealObserver.observe(el);
 });
 
 const toast = document.getElementById("toast");
@@ -1000,4 +1228,5 @@ document.getElementById("copyEmailBtn").addEventListener("click", async () => {
 });
 
 document.getElementById("year").textContent = new Date().getFullYear();
+initHeroSlider();
 applyLanguage("en");
