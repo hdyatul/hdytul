@@ -675,6 +675,13 @@ const translations = {
     vid_title: "Selected Reels",
     vid_all: "Instagram Reels ↗",
     vid_ig_audio: "Audio on IG ↗",
+    dreel_tag: "FEATURED DATA STORYTELLING · FULL AUDIO",
+    dreel_title: "Satu Data Sumsel — Official Statistics Reels",
+    dreel_desc:
+      "End-to-end data storytelling video translating South Sumatra’s official BPS statistical release (trade surplus, inflation, farmer exchange rate, tourism, and LRT ridership) into an engaging 9:16 motion infographic reel with animated 2D presenter and voiceover.",
+    dreel_p1: "<strong>Source:</strong> Official BPS South Sumatra Statistical Release (BRS)",
+    dreel_p2: "<strong>Pipeline:</strong> Data Structuring → Script → Animated Charts → 2D Rig &amp; Audio Mix",
+    dreel_p3: "<strong>Format:</strong> 9:16 Vertical Reels (01:50) · Clean Portfolio Cut",
     about_eyebrow: "EXPERIENCE & SERVICES",
     about_title: "Beyond Photography",
     hl1_desc: "Digital statistical book layout, custom chapter covers, and visual summaries for Dinas Kominfo Sumsel.",
@@ -723,6 +730,13 @@ const translations = {
     vid_title: "Reels Pilihan",
     vid_all: "Instagram Reels ↗",
     vid_ig_audio: "Audio di IG ↗",
+    dreel_tag: "UNGGULAN DATA STORYTELLING · AUDIO LENGKAP",
+    dreel_title: "Satu Data Sumsel — Reels Berita Resmi Statistik",
+    dreel_desc:
+      "Video data storytelling menyeluruh yang mengolah rilis resmi statistik BPS Sumatera Selatan (surplus perdagangan, inflasi, Nilai Tukar Petani, pariwisata, dan penumpang LRT) menjadi Reels infografis 9:16 lengkap dengan presenter animasi 2D dan sulih suara.",
+    dreel_p1: "<strong>Sumber:</strong> Berita Resmi Statistik (BRS) BPS Sumatera Selatan",
+    dreel_p2: "<strong>Alur Kerja:</strong> Olah Data → Naskah → Grafik Animasi → Presenter 2D &amp; Mixing Audio",
+    dreel_p3: "<strong>Format:</strong> Reels Vertikal 9:16 (01:50) · Versi Portofolio Bersih",
     about_eyebrow: "PENGALAMAN & LAYANAN",
     about_title: "Lebih dari Fotografi",
     hl1_desc: "Tata letak buku statistik digital, desain sampul bab khusus, dan ringkasan visual untuk Dinas Kominfo Sumsel.",
@@ -952,7 +966,7 @@ function renderVideos() {
     )
     .join("");
 
-  const players = videoGrid.querySelectorAll("video");
+  const players = document.querySelectorAll("#video video");
   players.forEach((player) => {
     player.addEventListener("play", () => {
       players.forEach((other) => {
