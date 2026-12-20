@@ -143,6 +143,17 @@ const portfolioItems = [
     igUrl: "https://www.instagram.com/p/BHHTYIzg6em/"
   },
   {
+    src: "assets/images/documentary-1000guru-volunteer.png",
+    category: "event",
+    catLabel: { en: "Portrait & Event", id: "Potret & Acara" },
+    title: { en: "1000 Guru Sumsel — Volunteer Documentary", id: "1000 Guru Sumsel — Dokumentasi Volunteer" },
+    desc: {
+      en: "Candid community documentary shot during volunteer education outreach at SDN 18 Desa Aurstanding (2015).",
+      id: "Foto dokumenter candid saat menjadi volunteer pendidikan 1000 Guru Sumsel di SDN 18 Desa Aurstanding (2015)."
+    },
+    igUrl: "https://www.instagram.com/p/6Hjv37Hekl/"
+  },
+  {
     src: "assets/images/wedding-golden-hour.png",
     category: "wedding",
     catLabel: { en: "Wedding", id: "Pernikahan" },
@@ -505,7 +516,7 @@ const translations = {
     metric_4: "Full-Time, Retainer & Project",
     work_eyebrow: "CURATED FROM @AFTEREATSLEEP",
     work_title: "Selected Visual Works",
-    filter_all: "All (18)",
+    filter_all: "All (19)",
     filter_food: "Food & Commercial",
     filter_event: "Portrait & Event",
     filter_wedding: "Wedding",
@@ -582,7 +593,7 @@ const translations = {
     metric_4: "Full-Time, Retainer & Proyek",
     work_eyebrow: "KURASI DARI @AFTEREATSLEEP",
     work_title: "Karya Visual Pilihan",
-    filter_all: "Semua (18)",
+    filter_all: "Semua (19)",
     filter_food: "Kuliner & Komersial",
     filter_event: "Potret & Acara",
     filter_wedding: "Pernikahan",
