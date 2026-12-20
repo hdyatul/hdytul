@@ -422,9 +422,39 @@ const coupleStories = [
   {
     name: "Windy & Ikhsan",
     year: "2017",
-    series: { en: "Akad Nikah Series + Couple Travel Film", id: "Seri Akad Nikah + Film Perjalanan" },
+    series: { en: "Bali Prewedding → Akad Nikah + Travel Film", id: "Prewedding Bali → Akad Nikah + Film Perjalanan" },
     hasVideo: true,
     photos: [
+      {
+        src: "assets/couples/windy-ikhsan-prewed-boardwalk.png",
+        stageKey: "prewed",
+        stageLabel: { en: "Prewedding", id: "Prewedding" },
+        desc: {
+          en: "Windy & Ikhsan holding hands along a wooden boardwalk above a serene mangrove lagoon.",
+          id: "Windy & Ikhsan bergandengan di jembatan kayu di atas laguna mangrove yang tenang."
+        },
+        igUrl: "https://www.instagram.com/p/BT46qd1jjsm/"
+      },
+      {
+        src: "assets/couples/windy-ikhsan-prewed-coast.png",
+        stageKey: "prewed",
+        stageLabel: { en: "Prewedding", id: "Prewedding" },
+        desc: {
+          en: "Sunset coastal prewedding portrait of Windy on rocky tidal pools along the Bali coast.",
+          id: "Potret prewedding senja Windy di tepian karang pantai Bali dengan pantulan air."
+        },
+        igUrl: "https://www.instagram.com/p/BUMjkn1jOSn/"
+      },
+      {
+        src: "assets/couples/windy-ikhsan-prewed-temple.png",
+        stageKey: "prewed",
+        stageLabel: { en: "Prewedding", id: "Prewedding" },
+        desc: {
+          en: "Dramatic editorial portrait of Windy in a violet tulle gown atop Balinese stone temple architecture.",
+          id: "Potret editorial dramatis Windy dalam gaun tulle ungu di arsitektur batu Bali."
+        },
+        igUrl: "https://www.instagram.com/p/BTlPwWoDATi/"
+      },
       {
         src: "assets/couples/windy-ikhsan-1-akad-portrait.png",
         stageKey: "wedding",
@@ -442,16 +472,6 @@ const coupleStories = [
         desc: {
           en: "Henna-adorned hands resting on red-and-gold Palembang songket.",
           id: "Detail tangan berhias henna di atas kain songket merah-emas Palembang."
-        },
-        igUrl: "https://www.instagram.com/aftereatsleep/p/BX1qZL1DqlP/"
-      },
-      {
-        src: "assets/couples/windy-ikhsan-3-akad-kebaya.png",
-        stageKey: "wedding",
-        stageLabel: { en: "Detail", id: "Detail" },
-        desc: {
-          en: "Editorial flat-lay of beaded white lace kebaya and folded songket.",
-          id: "Flat-lay editorial kebaya renda putih berpayet dan lipatan songket."
         },
         igUrl: "https://www.instagram.com/aftereatsleep/p/BX1qZL1DqlP/"
       },
