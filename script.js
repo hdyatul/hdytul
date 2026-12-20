@@ -1,8 +1,8 @@
 const portfolioItems = [
   {
     src: "assets/images/food-espresso-tamping.png",
-    category: "food",
-    catLabel: { en: "Food & Commercial", id: "Kuliner & Komersial" },
+    category: "coffee",
+    catLabel: { en: "Coffee & Cafe", id: "Kopi & Kafe" },
     title: { en: "Barista Espresso Tamping", id: "Barista Espresso Tamping" },
     desc: {
       en: "Macro commercial coffee shot with warm foreground bokeh.",
@@ -12,8 +12,8 @@ const portfolioItems = [
   },
   {
     src: "assets/images/food-marble-flatlay.png",
-    category: "food",
-    catLabel: { en: "Food & Commercial", id: "Kuliner & Komersial" },
+    category: "coffee",
+    catLabel: { en: "Coffee & Cafe", id: "Kopi & Kafe" },
     title: { en: "Marble Cafe Flat-Lay", id: "Flat-Lay Kafe Marmer" },
     desc: {
       en: "Minimalist tabletop pour shot for espresso and pastry promotion.",
@@ -23,8 +23,8 @@ const portfolioItems = [
   },
   {
     src: "assets/images/food-kopi-pulang.png",
-    category: "food",
-    catLabel: { en: "Food & Commercial", id: "Kuliner & Komersial" },
+    category: "coffee",
+    catLabel: { en: "Coffee & Cafe", id: "Kopi & Kafe" },
     title: { en: "Kopi Pulang — Craft Coffee Bar", id: "Kopi Pulang — Proses Seduh" },
     desc: {
       en: "Warm-toned editorial series capturing specialty beans and V60 brewing.",
@@ -34,8 +34,8 @@ const portfolioItems = [
   },
   {
     src: "assets/images/food-kopi-reading.png",
-    category: "food",
-    catLabel: { en: "Food & Commercial", id: "Kuliner & Komersial" },
+    category: "coffee",
+    catLabel: { en: "Coffee & Cafe", id: "Kopi & Kafe" },
     title: { en: "Tea & Quiet Reading — Kopi Pulang", id: "Teh & Sudut Baca — Kopi Pulang" },
     desc: {
       en: "Warm angled tabletop composition with ceramic cup, glass server, and book.",
@@ -45,8 +45,8 @@ const portfolioItems = [
   },
   {
     src: "assets/images/food-crimson-latte.png",
-    category: "food",
-    catLabel: { en: "Food & Commercial", id: "Kuliner & Komersial" },
+    category: "coffee",
+    catLabel: { en: "Coffee & Cafe", id: "Kopi & Kafe" },
     title: { en: "Crimson Latte Art Study", id: "Studi Latte Art Keramik Merah" },
     desc: {
       en: "Moody low-key beverage still life of glossy red ceramic latte art.",
@@ -56,14 +56,36 @@ const portfolioItems = [
   },
   {
     src: "assets/images/commercial-cafe-apparel.png",
-    category: "food",
-    catLabel: { en: "Food & Commercial", id: "Kuliner & Komersial" },
+    category: "coffee",
+    catLabel: { en: "Coffee & Cafe", id: "Kopi & Kafe" },
     title: { en: "Cafe Lifestyle & Apparel", id: "Gaya Hidup Kafe & Apparel" },
     desc: {
       en: "Clean lifestyle commercial composition pairing beverage and graphic apparel.",
       id: "Komposisi komersial bergaya bersih memadukan minuman kafe dan produk apparel."
     },
     igUrl: "https://www.instagram.com/aftereatsleep/p/BLD2IwyjqD7/"
+  },
+  {
+    src: "assets/images/portrait-cafe-bokeh.png",
+    category: "coffee",
+    catLabel: { en: "Coffee & Cafe", id: "Kopi & Kafe" },
+    title: { en: "Warm Bokeh Espresso Cup", id: "Cangkir Espresso Bokeh Hangat" },
+    desc: {
+      en: "Natural-light cafe lifestyle shot featuring a pastel espresso cup and golden bokeh.",
+      id: "Foto gaya hidup kafe dengan cangkir espresso pastel dan bokeh keemasan."
+    },
+    igUrl: "https://www.instagram.com/aftereatsleep/p/BG2dCs9Het5/"
+  },
+  {
+    src: "assets/images/portrait-skybar-reflection.png",
+    category: "coffee",
+    catLabel: { en: "Coffee & Cafe", id: "Kopi & Kafe" },
+    title: { en: "Sky Bar Glass Reflection", id: "Refleksi Kaca Pitstop Sky Bar" },
+    desc: {
+      en: "Creative cafe beverage composition framed through a mirrored glass tabletop.",
+      id: "Komposisi minuman kafe kreatif memanfaatkan refleksi meja kaca di Pitstop Sky Bar."
+    },
+    igUrl: "https://www.instagram.com/aftereatsleep/p/BKmQlnJA8xo/"
   },
   {
     src: "assets/images/event-wsatcc-concert.png",
@@ -86,28 +108,6 @@ const portfolioItems = [
       id: "Potret candid bernuansa editorial melalui refleksi jendela kafe."
     },
     igUrl: "https://www.instagram.com/aftereatsleep/p/BSdob8Vjms-/"
-  },
-  {
-    src: "assets/images/portrait-cafe-bokeh.png",
-    category: "event",
-    catLabel: { en: "Portrait & Event", id: "Potret & Acara" },
-    title: { en: "Warm Bokeh Cafe Portrait", id: "Potret Kafe Bokeh Hangat" },
-    desc: {
-      en: "Natural-light lifestyle portrait with golden bokeh and pastel coffee cup.",
-      id: "Potret gaya hidup cahaya alami dengan bokeh keemasan dan cangkir espresso."
-    },
-    igUrl: "https://www.instagram.com/aftereatsleep/p/BG2dCs9Het5/"
-  },
-  {
-    src: "assets/images/portrait-skybar-reflection.png",
-    category: "event",
-    catLabel: { en: "Portrait & Event", id: "Potret & Acara" },
-    title: { en: "Sky Bar Mirror Reflection", id: "Refleksi Kaca Pitstop Sky Bar" },
-    desc: {
-      en: "Creative natural-light portrait framed through a mirrored glass tabletop.",
-      id: "Potret kreatif memanfaatkan refleksi meja kaca di Pitstop Sky Bar."
-    },
-    igUrl: "https://www.instagram.com/aftereatsleep/p/BKmQlnJA8xo/"
   },
   {
     src: "assets/images/portrait-traditional-velvet.png",
@@ -154,6 +154,39 @@ const portfolioItems = [
     igUrl: "https://www.instagram.com/p/6Hjv37Hekl/"
   },
   {
+    src: "assets/images/portrait-kelas-inspirasi-volunteer.png",
+    category: "event",
+    catLabel: { en: "Portrait & Event", id: "Potret & Acara" },
+    title: { en: "Kelas Inspirasi — Volunteer Classroom", id: "Kelas Inspirasi — Potret Volunteer" },
+    desc: {
+      en: "Natural-light human portrait of primary school students during a Kelas Inspirasi volunteer session (2014).",
+      id: "Potret humanis cahaya alami siswa sekolah dasar saat kegiatan volunteer Kelas Inspirasi (2014)."
+    },
+    igUrl: "https://www.instagram.com/p/v4zebRHesM/"
+  },
+  {
+    src: "assets/images/portrait-playground-sunday.png",
+    category: "event",
+    catLabel: { en: "Portrait & Event", id: "Potret & Acara" },
+    title: { en: "Sunday Morning Playground", id: "Tawa Minggu Pagi" },
+    desc: {
+      en: "Joyful candid human portrait of neighborhood children laughing down a playground slide (2015).",
+      id: "Potret humanis candid keceriaan anak-anak bermain bersama di perosotan pagi hari (2015)."
+    },
+    igUrl: "https://www.instagram.com/p/0OpofmHemN/"
+  },
+  {
+    src: "assets/images/portrait-musi-kemaro-boat.png",
+    category: "event",
+    catLabel: { en: "Portrait & Event", id: "Potret & Acara" },
+    title: { en: "Musi River — Journey to Kemaro Island", id: "Sungai Musi — Menuju Pulau Kemaro" },
+    desc: {
+      en: "Documentary human portrait of families riding a wooden boat across the Musi River during Lunar New Year (2015).",
+      id: "Potret dokumenter warga dan keluarga menumpangi perahu kayu menyusuri Sungai Musi saat libur Imlek (2015)."
+    },
+    igUrl: "https://www.instagram.com/p/zYaDKanehj/"
+  },
+  {
     src: "assets/images/wedding-golden-hour.png",
     category: "wedding",
     catLabel: { en: "Wedding", id: "Pernikahan" },
@@ -174,6 +207,17 @@ const portfolioItems = [
       id: "Konsep prewedding bercerita di peron kereta dengan nuansa sinematik."
     },
     igUrl: "https://www.instagram.com/aftereatsleep/p/BKilApxAW_i/"
+  },
+  {
+    src: "assets/images/cityscape-palembang-dusk.png",
+    category: "travel",
+    catLabel: { en: "Travel & Editorial", id: "Travel & Editorial" },
+    title: { en: "Palembang Dusk — Cityscape Trails", id: "Senja Palembang — Cityscape" },
+    desc: {
+      en: "Elevated twilight long-exposure cityscape of Bundaran Air Mancur with glowing traffic light trails (2015).",
+      id: "Foto cityscape long-exposure Bundaran Air Mancur Palembang dengan jejak cahaya lalu lintas saat senja (2015)."
+    },
+    igUrl: "https://www.instagram.com/p/0ItorxnehX/"
   },
   {
     src: "assets/images/editorial-traditional-weaver.png",
@@ -516,8 +560,8 @@ const translations = {
     metric_4: "Full-Time, Retainer & Project",
     work_eyebrow: "CURATED FROM @AFTEREATSLEEP",
     work_title: "Selected Visual Works",
-    filter_all: "All (19)",
-    filter_food: "Food & Commercial",
+    filter_all: "All (23)",
+    filter_coffee: "Coffee & Cafe",
     filter_event: "Portrait & Event",
     filter_wedding: "Wedding",
     filter_travel: "Travel & Editorial",
@@ -593,8 +637,8 @@ const translations = {
     metric_4: "Full-Time, Retainer & Proyek",
     work_eyebrow: "KURASI DARI @AFTEREATSLEEP",
     work_title: "Karya Visual Pilihan",
-    filter_all: "Semua (19)",
-    filter_food: "Kuliner & Komersial",
+    filter_all: "Semua (23)",
+    filter_coffee: "Kopi & Kafe",
     filter_event: "Potret & Acara",
     filter_wedding: "Pernikahan",
     filter_travel: "Travel & Editorial",
