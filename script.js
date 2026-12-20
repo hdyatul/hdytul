@@ -229,9 +229,29 @@ const coupleStories = [
   {
     name: "dr. Ulik & dr. Kevin",
     year: "2017",
-    series: { en: "Couple Portrait → Akad & Wedding", id: "Potret Pasangan → Akad & Resepsi" },
+    series: { en: "Prewedding & Couple → Akad & Wedding", id: "Prewedding & Couple → Akad & Resepsi" },
     hasVideo: false,
     photos: [
+      {
+        src: "assets/couples/ulik-kevin-prewed-cosmos.png",
+        stageKey: "prewed",
+        stageLabel: { en: "Prewedding", id: "Prewedding" },
+        desc: {
+          en: "Candid prewedding embrace amid pink and white cosmos flowers under a clear sky.",
+          id: "Momen prewedding hangat di tengah hamparan bunga kosmos merah muda dan putih."
+        },
+        igUrl: "https://www.instagram.com/p/BTTCQK7DzmP/"
+      },
+      {
+        src: "assets/couples/ulik-kevin-prewed-purple-field.png",
+        stageKey: "prewed",
+        stageLabel: { en: "Prewedding", id: "Prewedding" },
+        desc: {
+          en: "Couple standing back-to-back in a sweeping purple flower field.",
+          id: "Sesi prewedding berlatar ladang bunga ungu yang luas."
+        },
+        igUrl: "https://www.instagram.com/p/BTWWQZVj7m6/"
+      },
       {
         src: "assets/images/portrait-cafe-window.png",
         stageKey: "prewed",
@@ -662,7 +682,7 @@ function renderCouples() {
               : ""
           }
         </div>
-        <div class="couple-photos">
+        <div class="couple-photos${couple.photos.length === 6 ? " cols-3" : ""}">
           ${couple.photos
             .map(
               (photo, pIdx) => `
