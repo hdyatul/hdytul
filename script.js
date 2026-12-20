@@ -177,6 +177,201 @@ const portfolioItems = [
   }
 ];
 
+const coupleStories = [
+  {
+    name: "Rio & Tiara",
+    year: "2018",
+    series: { en: "Prewedding → Wedding + 2 Films", id: "Prewedding → Pernikahan + 2 Film" },
+    hasVideo: true,
+    photos: [
+      {
+        src: "assets/couples/rio-tiara-1-prewed-coast.png",
+        stageKey: "prewed",
+        stageLabel: { en: "Prewedding", id: "Prewedding" },
+        desc: {
+          en: "Rio & Tiara walking barefoot along coastal cliffs in wedding attire.",
+          id: "Rio & Tiara berjalan di tebing pesisir dalam balutan busana pernikahan."
+        },
+        igUrl: "https://www.instagram.com/aftereatsleep/p/BlYDKOcgtou/"
+      },
+      {
+        src: "assets/couples/rio-tiara-2-prewed-flowers.png",
+        stageKey: "prewed",
+        stageLabel: { en: "Prewedding", id: "Prewedding" },
+        desc: {
+          en: "Hand-in-hand prewedding stroll through burgundy celosia blooms.",
+          id: "Sesi prewedding berjalan bergandengan di taman bunga celosia."
+        },
+        igUrl: "https://www.instagram.com/aftereatsleep/p/BlYC3Srgs_h/"
+      },
+      {
+        src: "assets/couples/rio-tiara-3-wedding-bridal.png",
+        stageKey: "wedding",
+        stageLabel: { en: "Wedding", id: "Pernikahan" },
+        desc: {
+          en: "Soft window-lit bridal portrait in beaded white lace kebaya and tiara.",
+          id: "Potret pengantin wanita dengan cahaya jendela lembut dalam kebaya renda putih."
+        },
+        igUrl: "https://www.instagram.com/aftereatsleep/p/BlYDlO3gQKf/"
+      },
+      {
+        src: "assets/couples/rio-tiara-4-wedding-prep.png",
+        stageKey: "wedding",
+        stageLabel: { en: "Wedding Prep", id: "Persiapan" },
+        desc: {
+          en: "Bridal prep in T & R monogrammed robe placing Palembang gold headpiece.",
+          id: "Momen persiapan pengantin mengenakan mahkota emas khas Palembang."
+        },
+        igUrl: "https://www.instagram.com/aftereatsleep/p/BlYDyXSgTdp/"
+      }
+    ]
+  },
+  {
+    name: "dr. Ulik & dr. Kevin",
+    year: "2017",
+    series: { en: "Couple Portrait → Akad & Wedding", id: "Potret Pasangan → Akad & Resepsi" },
+    hasVideo: false,
+    photos: [
+      {
+        src: "assets/images/portrait-cafe-window.png",
+        stageKey: "prewed",
+        stageLabel: { en: "Couple", id: "Couple" },
+        desc: {
+          en: "Candid cafe window reflection portrait of dr. Ulik & dr. Kevin.",
+          id: "Potret candid dr. Ulik & dr. Kevin melalui refleksi jendela kafe."
+        },
+        igUrl: "https://www.instagram.com/aftereatsleep/p/BSdob8Vjms-/"
+      },
+      {
+        src: "assets/couples/ulik-kevin-2-wedding-akad.png",
+        stageKey: "wedding",
+        stageLabel: { en: "Akad Nikah", id: "Akad Nikah" },
+        desc: {
+          en: "Intimate post-Akad forehead kiss in matching white ceremony attire.",
+          id: "Momen hangat setelah Akad Nikah dalam busana putih serasi."
+        },
+        igUrl: "https://www.instagram.com/aftereatsleep/p/BWvxjv3jKZH/"
+      },
+      {
+        src: "assets/couples/ulik-kevin-3-wedding-siger.png",
+        stageKey: "wedding",
+        stageLabel: { en: "Wedding", id: "Pernikahan" },
+        desc: {
+          en: "Full-length bridal portrait in navy-and-silver embroidered gown and siger crown.",
+          id: "Potret pengantin penuh dalam gaun bordir biru-perak dan mahkota siger."
+        },
+        igUrl: "https://www.instagram.com/aftereatsleep/p/BWgbWDhjh1b/"
+      },
+      {
+        src: "assets/couples/ulik-kevin-4-wedding-henna.png",
+        stageKey: "wedding",
+        stageLabel: { en: "Detail", id: "Detail" },
+        desc: {
+          en: "Intricate bridal henna framing U & K initials and wedding rings.",
+          id: "Detail henna pengantin dengan inisial U & K beserta cincin pernikahan."
+        },
+        igUrl: "https://www.instagram.com/aftereatsleep/p/BWgei34jhFr/"
+      }
+    ]
+  },
+  {
+    name: "Herza & Putri",
+    year: "2017",
+    series: { en: "Prewedding → Palembang Reception", id: "Prewedding → Resepsi Palembang" },
+    hasVideo: false,
+    photos: [
+      {
+        src: "assets/couples/herza-putri-1-prewed-window.png",
+        stageKey: "prewed",
+        stageLabel: { en: "Prewedding", id: "Prewedding" },
+        desc: {
+          en: "Outdoor cafe prewedding portrait framed by tall industrial windows.",
+          id: "Sesi prewedding kafe luar ruangan berlatar jendela industrial tinggi."
+        },
+        igUrl: "https://www.instagram.com/aftereatsleep/p/BaDc0JSjbeS/"
+      },
+      {
+        src: "assets/couples/herza-putri-2-prewed-cafe.png",
+        stageKey: "prewed",
+        stageLabel: { en: "Prewedding", id: "Prewedding" },
+        desc: {
+          en: "Playful indoor cafe interaction beside a sunlit white brick wall.",
+          id: "Momen santai di dalam kafe dengan dinding bata putih bercahaya alami."
+        },
+        igUrl: "https://www.instagram.com/aftereatsleep/p/BaDcuYEjVe2/"
+      },
+      {
+        src: "assets/couples/herza-putri-3-wedding-stage.png",
+        stageKey: "wedding",
+        stageLabel: { en: "Wedding", id: "Pernikahan" },
+        desc: {
+          en: "Couple on the reception stage in royal-blue and gold Palembang attire.",
+          id: "Pasangan di pelaminan dalam busana adat Palembang biru-emas."
+        },
+        igUrl: "https://www.instagram.com/aftereatsleep/p/BaScgR3D6Ub/"
+      },
+      {
+        src: "assets/couples/herza-putri-4-wedding-songket.png",
+        stageKey: "wedding",
+        stageLabel: { en: "Wedding", id: "Pernikahan" },
+        desc: {
+          en: "Full-length reception portrait in royal-blue Palembang songket and gold headdress.",
+          id: "Potret penuh resepsi dalam balutan songket Palembang dan mahkota emas."
+        },
+        igUrl: "https://www.instagram.com/aftereatsleep/p/BaScgR3D6Ub/"
+      }
+    ]
+  },
+  {
+    name: "Windy & Ikhsan",
+    year: "2017",
+    series: { en: "Akad Nikah Series + Couple Travel Film", id: "Seri Akad Nikah + Film Perjalanan" },
+    hasVideo: true,
+    photos: [
+      {
+        src: "assets/couples/windy-ikhsan-1-akad-portrait.png",
+        stageKey: "wedding",
+        stageLabel: { en: "Akad Nikah", id: "Akad Nikah" },
+        desc: {
+          en: "Softly lit bridal portrait of Windy in white lace hijab and pearl tiara.",
+          id: "Potret lembut pengantin dalam hijab renda putih dan tiara mutiara."
+        },
+        igUrl: "https://www.instagram.com/aftereatsleep/p/BX1qZL1DqlP/"
+      },
+      {
+        src: "assets/couples/windy-ikhsan-2-akad-henna.png",
+        stageKey: "wedding",
+        stageLabel: { en: "Detail", id: "Detail" },
+        desc: {
+          en: "Henna-adorned hands resting on red-and-gold Palembang songket.",
+          id: "Detail tangan berhias henna di atas kain songket merah-emas Palembang."
+        },
+        igUrl: "https://www.instagram.com/aftereatsleep/p/BX1qZL1DqlP/"
+      },
+      {
+        src: "assets/couples/windy-ikhsan-3-akad-kebaya.png",
+        stageKey: "wedding",
+        stageLabel: { en: "Detail", id: "Detail" },
+        desc: {
+          en: "Editorial flat-lay of beaded white lace kebaya and folded songket.",
+          id: "Flat-lay editorial kebaya renda putih berpayet dan lipatan songket."
+        },
+        igUrl: "https://www.instagram.com/aftereatsleep/p/BX1qZL1DqlP/"
+      },
+      {
+        src: "assets/couples/windy-ikhsan-4-akad-window.png",
+        stageKey: "wedding",
+        stageLabel: { en: "Akad Nikah", id: "Akad Nikah" },
+        desc: {
+          en: "Full-length backlit bridal portrait beside a tall window.",
+          id: "Potret pengantin penuh dengan siluet cahaya lembut di samping jendela."
+        },
+        igUrl: "https://www.instagram.com/aftereatsleep/p/BX1qZL1DqlP/"
+      }
+    ]
+  }
+];
+
 const videoItems = [
   {
     src: "assets/videos/trailer-desilia-fajar.mp4",
@@ -248,6 +443,7 @@ const videoItems = [
 const translations = {
   en: {
     nav_work: "Work",
+    nav_couples: "Couple Stories",
     nav_data: "Data & Cases",
     nav_video: "Video",
     nav_services: "Services",
@@ -272,6 +468,11 @@ const translations = {
     filter_event: "Portrait & Event",
     filter_wedding: "Wedding",
     filter_travel: "Travel & Editorial",
+    cpl_eyebrow: "PREWEDDING → WEDDING SERIES",
+    cpl_title: "Featured Couple Stories",
+    cpl_sub:
+      "Complete visual journeys grouped by the same couple—from prewedding and engagement portraits to akad nikah and reception.",
+    cpl_watch_film: "Watch Film ↓",
     feat_eyebrow: "DATA & COMMERCIAL IMPACT",
     feat_title: "Publications, Data & Brand Work",
     case1_badge: "Digital Publication & Layout",
@@ -319,6 +520,7 @@ const translations = {
   },
   id: {
     nav_work: "Karya",
+    nav_couples: "Cerita Pasangan",
     nav_data: "Data & Publikasi",
     nav_video: "Video",
     nav_services: "Layanan",
@@ -343,6 +545,11 @@ const translations = {
     filter_event: "Potret & Acara",
     filter_wedding: "Pernikahan",
     filter_travel: "Travel & Editorial",
+    cpl_eyebrow: "SERI PREWEDDING → PERNIKAHAN",
+    cpl_title: "Cerita Pasangan Pilihan",
+    cpl_sub:
+      "Perjalanan visual lengkap yang dikelompokkan berdasarkan pasangan yang sama—dari sesi prewedding hingga akad nikah dan resepsi.",
+    cpl_watch_film: "Tonton Film ↓",
     feat_eyebrow: "DAMPAK DATA & KOMERSIAL",
     feat_title: "Publikasi, Data & Proyek Brand",
     case1_badge: "Publikasi Digital & Tata Letak",
@@ -394,6 +601,7 @@ let currentLang = "en";
 let currentFilter = "all";
 
 const galleryGrid = document.getElementById("galleryGrid");
+const couplesList = document.getElementById("couplesList");
 const videoGrid = document.getElementById("videoGrid");
 const lightbox = document.getElementById("lightbox");
 const lightboxImg = document.getElementById("lightboxImg");
@@ -427,6 +635,62 @@ function renderGallery() {
 
   document.querySelectorAll(".gallery-card").forEach((card) => {
     const open = () => openLightbox(Number(card.dataset.index));
+    card.addEventListener("click", open);
+    card.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        open();
+      }
+    });
+  });
+}
+
+function renderCouples() {
+  if (!couplesList) return;
+  couplesList.innerHTML = coupleStories
+    .map(
+      (couple, cIdx) => `
+      <article class="couple-album">
+        <div class="couple-header">
+          <div class="couple-title-wrap">
+            <h3>${couple.name}</h3>
+            <span class="couple-meta">${couple.series[currentLang]} &bull; ${couple.year}</span>
+          </div>
+          ${
+            couple.hasVideo
+              ? `<a href="#video" class="btn btn-outline btn-sm">${translations[currentLang].cpl_watch_film}</a>`
+              : ""
+          }
+        </div>
+        <div class="couple-photos">
+          ${couple.photos
+            .map(
+              (photo, pIdx) => `
+            <div class="couple-photo-card" data-couple="${cIdx}" data-photo="${pIdx}" tabindex="0" role="button" aria-label="${couple.name} - ${photo.stageLabel[currentLang]}">
+              <img src="${photo.src}" alt="${couple.name} — ${photo.stageLabel[currentLang]}" loading="lazy" />
+              <span class="stage-pill ${photo.stageKey === "prewed" ? "stage-prewed" : ""}">${photo.stageLabel[currentLang]}</span>
+            </div>
+          `
+            )
+            .join("")}
+        </div>
+      </article>
+    `
+    )
+    .join("");
+
+  couplesList.querySelectorAll(".couple-photo-card").forEach((card) => {
+    const open = () => {
+      const couple = coupleStories[Number(card.dataset.couple)];
+      const photo = couple.photos[Number(card.dataset.photo)];
+      openLightboxData({
+        src: photo.src,
+        cat: `${couple.name} • ${photo.stageLabel[currentLang]}`,
+        title: `${couple.name} (${couple.year})`,
+        desc: photo.desc[currentLang],
+        igUrl: photo.igUrl
+      });
+    };
     card.addEventListener("click", open);
     card.addEventListener("keydown", (e) => {
       if (e.key === "Enter" || e.key === " ") {
@@ -471,18 +735,28 @@ function renderVideos() {
   });
 }
 
-function openLightbox(index) {
-  const item = portfolioItems[index];
-  if (!item) return;
-  lightboxImg.src = item.src;
-  lightboxImg.alt = item.title[currentLang];
-  lightboxCat.textContent = item.catLabel[currentLang];
-  lightboxTitle.textContent = item.title[currentLang];
-  lightboxDesc.textContent = item.desc[currentLang];
-  lightboxLink.href = item.igUrl;
+function openLightboxData({ src, cat, title, desc, igUrl }) {
+  lightboxImg.src = src;
+  lightboxImg.alt = title;
+  lightboxCat.textContent = cat;
+  lightboxTitle.textContent = title;
+  lightboxDesc.textContent = desc;
+  lightboxLink.href = igUrl;
   lightbox.classList.add("open");
   lightbox.setAttribute("aria-hidden", "false");
   document.body.style.overflow = "hidden";
+}
+
+function openLightbox(index) {
+  const item = portfolioItems[index];
+  if (!item) return;
+  openLightboxData({
+    src: item.src,
+    cat: item.catLabel[currentLang],
+    title: item.title[currentLang],
+    desc: item.desc[currentLang],
+    igUrl: item.igUrl
+  });
 }
 
 function closeLightbox() {
@@ -504,6 +778,7 @@ function applyLanguage(lang) {
     btn.classList.toggle("active", btn.dataset.lang === lang);
   });
   renderGallery();
+  renderCouples();
   renderVideos();
 }
 
