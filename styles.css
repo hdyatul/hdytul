@@ -481,8 +481,8 @@ h2 {
 /* Video Grid */
 .video-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 20px;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
 }
 
 .video-card {
@@ -490,62 +490,82 @@ h2 {
   overflow: hidden;
   background: var(--surface);
   border: 1px solid var(--border);
-  transition: transform 0.25s ease, border-color 0.25s ease;
+  transition: border-color 0.25s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.video-card.featured-video {
+  grid-column: span 2;
 }
 
 .video-card:hover {
-  transform: translateY(-4px);
   border-color: rgba(217, 155, 82, 0.5);
 }
 
-.video-thumb {
+.video-player-wrap {
   position: relative;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: 16 / 9;
+  background: #08090b;
   overflow: hidden;
 }
 
-.video-thumb img {
+.video-player-wrap video {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  filter: brightness(0.82);
-  transition: transform 0.4s ease, filter 0.3s ease;
+  display: block;
 }
 
-.video-card:hover .video-thumb img {
-  transform: scale(1.04);
-  filter: brightness(0.95);
-}
-
-.play-badge {
+.video-duration {
   position: absolute;
-  inset: 0;
-  margin: auto;
-  width: 52px;
-  height: 52px;
-  border-radius: 50%;
-  background: rgba(14, 15, 17, 0.78);
-  border: 1px solid rgba(255, 255, 255, 0.3);
+  top: 12px;
+  right: 12px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: rgba(14, 15, 17, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  font-size: 0.75rem;
+  font-weight: 600;
   color: var(--text);
-  display: grid;
-  place-items: center;
-  font-size: 1.1rem;
-  padding-left: 3px;
+  pointer-events: none;
 }
 
 .video-info {
-  padding: 16px;
+  padding: 16px 18px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
+}
+
+.video-info-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
 }
 
 .video-info h3 {
-  margin: 6px 0 6px;
-  font-size: 1.02rem;
+  margin: 0;
+  font-size: 1.05rem;
 }
 
 .video-info p {
   margin: 0;
   font-size: 0.86rem;
   color: var(--muted);
+}
+
+.video-ig-link {
+  font-size: 0.78rem;
+  color: var(--accent);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.video-ig-link:hover {
+  text-decoration: underline;
 }
 
 /* Services */
@@ -786,6 +806,9 @@ h2 {
   .video-grid,
   .services-grid {
     grid-template-columns: 1fr;
+  }
+  .video-card.featured-video {
+    grid-column: span 1;
   }
   .contact-box {
     padding: 26px 20px;

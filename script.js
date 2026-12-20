@@ -33,6 +33,28 @@ const portfolioItems = [
     igUrl: "https://www.instagram.com/aftereatsleep/p/BKzLcJQjYBv/"
   },
   {
+    src: "assets/images/food-kopi-reading.png",
+    category: "food",
+    catLabel: { en: "Food & Commercial", id: "Kuliner & Komersial" },
+    title: { en: "Tea & Quiet Reading — Kopi Pulang", id: "Teh & Sudut Baca — Kopi Pulang" },
+    desc: {
+      en: "Warm angled tabletop composition with ceramic cup, glass server, and book.",
+      id: "Komposisi meja kafe hangat memadukan cangkir keramik, server kaca, dan buku."
+    },
+    igUrl: "https://www.instagram.com/aftereatsleep/p/BKsuOWCAKM/"
+  },
+  {
+    src: "assets/images/food-crimson-latte.png",
+    category: "food",
+    catLabel: { en: "Food & Commercial", id: "Kuliner & Komersial" },
+    title: { en: "Crimson Latte Art Study", id: "Studi Latte Art Keramik Merah" },
+    desc: {
+      en: "Moody low-key beverage still life of glossy red ceramic latte art.",
+      id: "Foto still-life minuman bernuansa low-key dengan cangkir keramik merah."
+    },
+    igUrl: "https://www.instagram.com/aftereatsleep/p/BG1rOb4Heui/"
+  },
+  {
     src: "assets/images/commercial-cafe-apparel.png",
     category: "food",
     catLabel: { en: "Food & Commercial", id: "Kuliner & Komersial" },
@@ -66,6 +88,39 @@ const portfolioItems = [
     igUrl: "https://www.instagram.com/aftereatsleep/p/BSdob8Vjms-/"
   },
   {
+    src: "assets/images/portrait-cafe-bokeh.png",
+    category: "event",
+    catLabel: { en: "Portrait & Event", id: "Potret & Acara" },
+    title: { en: "Warm Bokeh Cafe Portrait", id: "Potret Kafe Bokeh Hangat" },
+    desc: {
+      en: "Natural-light lifestyle portrait with golden bokeh and pastel coffee cup.",
+      id: "Potret gaya hidup cahaya alami dengan bokeh keemasan dan cangkir espresso."
+    },
+    igUrl: "https://www.instagram.com/aftereatsleep/p/BG2dCs9Het5/"
+  },
+  {
+    src: "assets/images/portrait-skybar-reflection.png",
+    category: "event",
+    catLabel: { en: "Portrait & Event", id: "Potret & Acara" },
+    title: { en: "Sky Bar Mirror Reflection", id: "Refleksi Kaca Pitstop Sky Bar" },
+    desc: {
+      en: "Creative natural-light portrait framed through a mirrored glass tabletop.",
+      id: "Potret kreatif memanfaatkan refleksi meja kaca di Pitstop Sky Bar."
+    },
+    igUrl: "https://www.instagram.com/aftereatsleep/p/BKmQlnJA8xo/"
+  },
+  {
+    src: "assets/images/portrait-traditional-velvet.png",
+    category: "event",
+    catLabel: { en: "Portrait & Event", id: "Potret & Acara" },
+    title: { en: "Traditional Attire Portrait", id: "Potret Busana Tradisional" },
+    desc: {
+      en: "Outdoor cultural portrait in embroidered velvet beneath soft tree canopy bokeh.",
+      id: "Potret budaya luar ruangan dengan busana beludru bordir dan bokeh pepohonan."
+    },
+    igUrl: "https://www.instagram.com/aftereatsleep/p/BSYiklMjseA/"
+  },
+  {
     src: "assets/images/wedding-golden-hour.png",
     category: "wedding",
     catLabel: { en: "Wedding", id: "Pernikahan" },
@@ -77,6 +132,39 @@ const portfolioItems = [
     igUrl: "https://www.instagram.com/aftereatsleep/p/B33mBGPAUhn/"
   },
   {
+    src: "assets/images/wedding-railway-departure.png",
+    category: "wedding",
+    catLabel: { en: "Wedding", id: "Pernikahan" },
+    title: { en: "Departure — Railway Prewedding", id: "Departure — Prewedding Stasiun" },
+    desc: {
+      en: "Cinematic storytelling prewedding frame on a railway platform with vintage luggage.",
+      id: "Konsep prewedding bercerita di peron kereta dengan nuansa sinematik."
+    },
+    igUrl: "https://www.instagram.com/aftereatsleep/p/BKilApxAW_i/"
+  },
+  {
+    src: "assets/images/editorial-traditional-weaver.png",
+    category: "travel",
+    catLabel: { en: "Travel & Editorial", id: "Travel & Editorial" },
+    title: { en: "Menenun — Traditional Loom Artisan", id: "Menenun — Pengrajin Tenun Tradisional" },
+    desc: {
+      en: "Dramatic window-lit documentary portrait of a traditional weaver at work.",
+      id: "Foto dokumenter dramatis pengrajin tenun dengan pencahayaan jendela alami."
+    },
+    igUrl: "https://www.instagram.com/aftereatsleep/p/BG3z8IinehG/"
+  },
+  {
+    src: "assets/images/editorial-bridge-construction.png",
+    category: "travel",
+    catLabel: { en: "Travel & Editorial", id: "Travel & Editorial" },
+    title: { en: "Building a Connection", id: "Konstruksi Jembatan Lengkung" },
+    desc: {
+      en: "Wide-angle twilight architectural shot of a steel arch bridge under construction.",
+      id: "Foto arsitektur sudut lebar jembatan baja saat senja."
+    },
+    igUrl: "https://www.instagram.com/aftereatsleep/p/BG0TfqSnekn/"
+  },
+  {
     src: "assets/images/travel-bali-architecture.png",
     category: "travel",
     catLabel: { en: "Travel & Editorial", id: "Travel & Editorial" },
@@ -86,6 +174,74 @@ const portfolioItems = [
       id: "Foto arsitektur simetris bernuansa editorial di Denpasar, Bali."
     },
     igUrl: "https://www.instagram.com/aftereatsleep/p/BTk9C5bDlFd/"
+  }
+];
+
+const videoItems = [
+  {
+    src: "assets/videos/trailer-desilia-fajar.mp4",
+    poster: "assets/videos/poster-desilia-fajar.png",
+    duration: "01:00",
+    featured: true,
+    tag: { en: "Featured Wedding Trailer", id: "Trailer Pernikahan Pilihan" },
+    title: { en: "Desilia & Fajar — Highlight Reel", id: "Desilia & Fajar — Highlight Reel" },
+    desc: {
+      en: "Cinematic pacing, color grading, and emotional storytelling.",
+      id: "Pacing sinematik, color grading, dan alur cerita yang emosional."
+    },
+    igUrl: "https://www.instagram.com/aftereatsleep/reel/Blbw6qbFX-t/"
+  },
+  {
+    src: "assets/videos/rio-tiara-coastal.mp4",
+    poster: "assets/videos/poster-rio-tiara-coastal.png",
+    duration: "00:59",
+    featured: false,
+    tag: { en: "Coastal Short Film", id: "Film Pendek Pesisir" },
+    title: { en: "Rio & Tiara — Coastal Film", id: "Rio & Tiara — Film Pesisir" },
+    desc: {
+      en: "Atmospheric outdoor cinematography and clean short-form cut.",
+      id: "Sinematografi luar ruangan yang atmosferik dengan potongan ritmis."
+    },
+    igUrl: "https://www.instagram.com/aftereatsleep/reel/BlZKHeynQXD/"
+  },
+  {
+    src: "assets/videos/trailer-rio-tiara.mp4",
+    poster: "assets/videos/poster-trailer-rio-tiara.png",
+    duration: "01:00",
+    featured: false,
+    tag: { en: "Wedding Trailer", id: "Trailer Pernikahan" },
+    title: { en: "Rio & Tiara — Ceremony Trailer", id: "Rio & Tiara — Trailer Resepsi" },
+    desc: {
+      en: "Event coverage editing blending ceremony moments and warm tones.",
+      id: "Editing dokumentasi acara memadukan momen prosesi dan warna hangat."
+    },
+    igUrl: "https://www.instagram.com/aftereatsleep/reel/BlYGAEXFnQe/"
+  },
+  {
+    src: "assets/videos/windy-ikhsan-film.mp4",
+    poster: "assets/videos/poster-windy-ikhsan.png",
+    duration: "00:59",
+    featured: false,
+    tag: { en: "Travel & Couple Story", id: "Travel & Cerita Pasangan" },
+    title: { en: "Windy & Ikhsan — Travel Film", id: "Windy & Ikhsan — Film Perjalanan" },
+    desc: {
+      en: "Narrative travel editing built for visual flow and audience retention.",
+      id: "Editing naratif perjalanan yang rapi untuk menjaga alur tontonan."
+    },
+    igUrl: "https://www.instagram.com/aftereatsleep/reel/BYFvyTADuXg/"
+  },
+  {
+    src: "assets/videos/couple-travel-film.mp4",
+    poster: "assets/videos/poster-couple-travel.png",
+    duration: "00:46",
+    featured: false,
+    tag: { en: "Short Travel Film", id: "Film Pendek Travel" },
+    title: { en: "Journey Short Film Cut", id: "Cuplikan Film Pendek Perjalanan" },
+    desc: {
+      en: "Dynamic handheld transitions and scenic storytelling montage.",
+      id: "Transisi dinamis dan montase cerita perjalanan sinematik."
+    },
+    igUrl: "https://www.instagram.com/aftereatsleep/reel/BTaUNOKD_5s/"
   }
 ];
 
@@ -111,7 +267,7 @@ const translations = {
     metric_4: "Full-Time, Retainer & Project",
     work_eyebrow: "CURATED FROM @AFTEREATSLEEP",
     work_title: "Selected Visual Works",
-    filter_all: "All",
+    filter_all: "All (16)",
     filter_food: "Food & Commercial",
     filter_event: "Portrait & Event",
     filter_wedding: "Wedding",
@@ -137,9 +293,7 @@ const translations = {
     vid_eyebrow: "MOTION & FILM EDITING",
     vid_title: "Selected Video Reels & Trailers",
     vid_all: "All Reels on Instagram →",
-    vid1_desc: "Cinematic pacing, color grading, and music-synced storytelling.",
-    vid2_desc: "Atmospheric outdoor cinematography and emotional short-form cut.",
-    vid3_desc: "Travel narrative editing built for engagement and rhythm.",
+    vid_ig_audio: "IG (with audio) ↗",
     srv_eyebrow: "HOW WE CAN WORK TOGETHER",
     srv_title: "Remote Roles & Services",
     srv1_title: "Data Visualization, Infographics & Video",
@@ -184,7 +338,7 @@ const translations = {
     metric_4: "Full-Time, Retainer & Proyek",
     work_eyebrow: "KURASI DARI @AFTEREATSLEEP",
     work_title: "Karya Visual Pilihan",
-    filter_all: "Semua",
+    filter_all: "Semua (16)",
     filter_food: "Kuliner & Komersial",
     filter_event: "Potret & Acara",
     filter_wedding: "Pernikahan",
@@ -210,9 +364,7 @@ const translations = {
     vid_eyebrow: "MOTION & EDITING VIDEO",
     vid_title: "Pilihan Video Reels & Trailer",
     vid_all: "Semua Reels di Instagram →",
-    vid1_desc: "Pacing sinematik, color grading, dan alur cerita sinkron musik.",
-    vid2_desc: "Sinematografi luar ruangan yang atmosferik dengan potongan ritmis.",
-    vid3_desc: "Editing naratif perjalanan yang rapi dan menarik ditonton.",
+    vid_ig_audio: "IG (dengan audio) ↗",
     srv_eyebrow: "CARA KITA BEKERJA SAMA",
     srv_title: "Posisi Remote & Layanan",
     srv1_title: "Visualisasi Data, Infografis & Video",
@@ -242,6 +394,7 @@ let currentLang = "en";
 let currentFilter = "all";
 
 const galleryGrid = document.getElementById("galleryGrid");
+const videoGrid = document.getElementById("videoGrid");
 const lightbox = document.getElementById("lightbox");
 const lightboxImg = document.getElementById("lightboxImg");
 const lightboxCat = document.getElementById("lightboxCat");
@@ -257,7 +410,7 @@ function renderGallery() {
 
   galleryGrid.innerHTML = filtered
     .map(
-      (item, idx) => `
+      (item) => `
       <article class="gallery-card" data-index="${portfolioItems.indexOf(item)}" tabindex="0" role="button" aria-label="${item.title[currentLang]}">
         <div class="gallery-thumb">
           <img src="${item.src}" alt="${item.title[currentLang]}" loading="lazy" />
@@ -280,6 +433,40 @@ function renderGallery() {
         e.preventDefault();
         open();
       }
+    });
+  });
+}
+
+function renderVideos() {
+  videoGrid.innerHTML = videoItems
+    .map(
+      (vid) => `
+      <article class="video-card${vid.featured ? " featured-video" : ""}">
+        <div class="video-player-wrap">
+          <video controls playsinline preload="metadata" poster="${vid.poster}">
+            <source src="${vid.src}" type="video/mp4" />
+          </video>
+          <span class="video-duration">${vid.duration}</span>
+        </div>
+        <div class="video-info">
+          <div class="video-info-top">
+            <span class="tag">${vid.tag[currentLang]}</span>
+            <a href="${vid.igUrl}" target="_blank" rel="noopener noreferrer" class="video-ig-link">${translations[currentLang].vid_ig_audio}</a>
+          </div>
+          <h3>${vid.title[currentLang]}</h3>
+          <p>${vid.desc[currentLang]}</p>
+        </div>
+      </article>
+    `
+    )
+    .join("");
+
+  const players = videoGrid.querySelectorAll("video");
+  players.forEach((player) => {
+    player.addEventListener("play", () => {
+      players.forEach((other) => {
+        if (other !== player && !other.paused) other.pause();
+      });
     });
   });
 }
@@ -317,6 +504,7 @@ function applyLanguage(lang) {
     btn.classList.toggle("active", btn.dataset.lang === lang);
   });
   renderGallery();
+  renderVideos();
 }
 
 document.querySelectorAll(".lang-btn").forEach((btn) => {
