@@ -533,23 +533,22 @@ h2 {
 
 .stage-pill.stage-prewed { color: var(--accent); }
 
-/* Featured Portrait Data Storytelling Reels (2-Column Balanced) */
+/* Featured Portrait Data Storytelling Reels (3-Column Balanced) */
 .data-reels-grid {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 20px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
   margin-bottom: 24px;
 }
 
 .data-reel-card {
-  display: grid;
-  grid-template-columns: 210px 1fr;
-  gap: 20px;
-  align-items: center;
-  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 14px;
   border-radius: 14px;
   background: var(--surface);
-  border: 1px solid rgba(216, 164, 100, 0.25);
+  border: 1px solid rgba(216, 164, 100, 0.22);
 }
 
 .portrait-video-wrap {
@@ -557,7 +556,6 @@ h2 {
   overflow: hidden;
   aspect-ratio: 9 / 16;
   background: #08090b;
-  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
 }
 
 .portrait-video-wrap video {
@@ -568,17 +566,17 @@ h2 {
 }
 
 .data-reel-copy h3 {
-  margin: 6px 0 10px;
+  margin: 4px 0 6px;
   font-family: "Instrument Serif", Georgia, serif;
   font-weight: 400;
-  font-size: 1.55rem;
+  font-size: 1.38rem;
   line-height: 1.15;
 }
 
 .data-reel-copy p {
   margin: 0;
   color: var(--muted);
-  font-size: 0.86rem;
+  font-size: 0.84rem;
 }
 
 /* Video Grid */
@@ -948,9 +946,8 @@ h2 {
 @media (max-width: 960px) {
   .hero-grid,
   .highlights-grid,
-  .tracks-row,
-  .data-reels-grid { grid-template-columns: 1fr; }
-  .data-reel-card { grid-template-columns: 200px 1fr; }
+  .tracks-row { grid-template-columns: 1fr; }
+  .data-reels-grid { grid-template-columns: repeat(2, 1fr); }
   .gallery-grid,
   .couple-photos,
   .couple-photos.cols-3 { grid-template-columns: repeat(2, 1fr); }
@@ -962,8 +959,7 @@ h2 {
   .hero { padding: 44px 0 36px; }
   .section { padding: 56px 0; }
   .hero-metrics { gap: 22px; }
-  .data-reel-card { grid-template-columns: 1fr; }
-  .portrait-video-wrap { max-width: 260px; margin: 0 auto; }
+  .data-reels-grid,
   .gallery-grid,
   .video-grid { grid-template-columns: 1fr; }
   .video-card.featured-video { grid-column: span 1; }
