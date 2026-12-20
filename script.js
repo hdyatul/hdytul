@@ -310,6 +310,16 @@ const coupleStories = [
     hasVideo: false,
     photos: [
       {
+        src: "assets/couples/ulik-kevin-prewed-double-exposure.png",
+        stageKey: "prewed",
+        stageLabel: { en: "Prewedding", id: "Prewedding" },
+        desc: {
+          en: "Ethereal double-exposure prewedding portrait blending facing profiles with misty treetops.",
+          id: "Potret prewedding double-exposure artistik memadukan siluet profil dengan pepohonan berkabut."
+        },
+        igUrl: "https://www.instagram.com/p/BTNRXiBjT0k/"
+      },
+      {
         src: "assets/couples/ulik-kevin-prewed-cosmos.png",
         stageKey: "prewed",
         stageLabel: { en: "Prewedding", id: "Prewedding" },
