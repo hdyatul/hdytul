@@ -533,25 +533,31 @@ h2 {
 
 .stage-pill.stage-prewed { color: var(--accent); }
 
-/* Featured Portrait Data Storytelling Reel */
-.data-reel-feature {
+/* Featured Portrait Data Storytelling Reels (2-Column Balanced) */
+.data-reels-grid {
   display: grid;
-  grid-template-columns: 300px 1fr;
-  gap: 32px;
-  align-items: center;
-  padding: 24px;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
   margin-bottom: 24px;
-  border-radius: 16px;
+}
+
+.data-reel-card {
+  display: grid;
+  grid-template-columns: 210px 1fr;
+  gap: 20px;
+  align-items: center;
+  padding: 20px;
+  border-radius: 14px;
   background: var(--surface);
-  border: 1px solid rgba(216, 164, 100, 0.28);
+  border: 1px solid rgba(216, 164, 100, 0.25);
 }
 
 .portrait-video-wrap {
-  border-radius: 12px;
+  border-radius: 10px;
   overflow: hidden;
   aspect-ratio: 9 / 16;
   background: #08090b;
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
 }
 
 .portrait-video-wrap video {
@@ -562,33 +568,17 @@ h2 {
 }
 
 .data-reel-copy h3 {
-  margin: 8px 0 12px;
+  margin: 6px 0 10px;
   font-family: "Instrument Serif", Georgia, serif;
   font-weight: 400;
-  font-size: clamp(1.7rem, 3vw, 2.3rem);
-  line-height: 1.12;
+  font-size: 1.55rem;
+  line-height: 1.15;
 }
 
 .data-reel-copy p {
-  margin: 0 0 18px;
-  color: var(--muted);
-  font-size: 0.94rem;
-  max-width: 58ch;
-}
-
-.dreel-points {
-  list-style: none;
-  padding: 0;
   margin: 0;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  font-size: 0.86rem;
   color: var(--muted);
-}
-
-.dreel-points strong {
-  color: var(--text);
+  font-size: 0.86rem;
 }
 
 /* Video Grid */
@@ -959,8 +949,8 @@ h2 {
   .hero-grid,
   .highlights-grid,
   .tracks-row,
-  .data-reel-feature { grid-template-columns: 1fr; }
-  .portrait-video-wrap { max-width: 300px; margin: 0 auto; }
+  .data-reels-grid { grid-template-columns: 1fr; }
+  .data-reel-card { grid-template-columns: 200px 1fr; }
   .gallery-grid,
   .couple-photos,
   .couple-photos.cols-3 { grid-template-columns: repeat(2, 1fr); }
@@ -972,6 +962,8 @@ h2 {
   .hero { padding: 44px 0 36px; }
   .section { padding: 56px 0; }
   .hero-metrics { gap: 22px; }
+  .data-reel-card { grid-template-columns: 1fr; }
+  .portrait-video-wrap { max-width: 260px; margin: 0 auto; }
   .gallery-grid,
   .video-grid { grid-template-columns: 1fr; }
   .video-card.featured-video { grid-column: span 1; }
