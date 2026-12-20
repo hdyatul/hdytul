@@ -1,0 +1,358 @@
+const portfolioItems = [
+  {
+    src: "assets/images/food-espresso-tamping.png",
+    category: "food",
+    catLabel: { en: "Food & Commercial", id: "Kuliner & Komersial" },
+    title: { en: "Barista Espresso Tamping", id: "Barista Espresso Tamping" },
+    desc: {
+      en: "Macro commercial coffee shot with warm foreground bokeh.",
+      id: "Foto makro kopi komersial dengan pencahayaan bokeh hangat."
+    },
+    igUrl: "https://www.instagram.com/aftereatsleep/p/BI7nrQDgEJ6/"
+  },
+  {
+    src: "assets/images/food-marble-flatlay.png",
+    category: "food",
+    catLabel: { en: "Food & Commercial", id: "Kuliner & Komersial" },
+    title: { en: "Marble Cafe Flat-Lay", id: "Flat-Lay Kafe Marmer" },
+    desc: {
+      en: "Minimalist tabletop pour shot for espresso and pastry promotion.",
+      id: "Foto produk minimalis menuang sirup ke cangkir espresso dan pastry."
+    },
+    igUrl: "https://www.instagram.com/aftereatsleep/p/BLCjVjYj3j7/"
+  },
+  {
+    src: "assets/images/food-kopi-pulang.png",
+    category: "food",
+    catLabel: { en: "Food & Commercial", id: "Kuliner & Komersial" },
+    title: { en: "Kopi Pulang — Craft Coffee Bar", id: "Kopi Pulang — Proses Seduh" },
+    desc: {
+      en: "Warm-toned editorial series capturing specialty beans and V60 brewing.",
+      id: "Seri editorial bernuansa hangat menampilkan biji kopi dan proses V60."
+    },
+    igUrl: "https://www.instagram.com/aftereatsleep/p/BKzLcJQjYBv/"
+  },
+  {
+    src: "assets/images/commercial-cafe-apparel.png",
+    category: "food",
+    catLabel: { en: "Food & Commercial", id: "Kuliner & Komersial" },
+    title: { en: "Cafe Lifestyle & Apparel", id: "Gaya Hidup Kafe & Apparel" },
+    desc: {
+      en: "Clean lifestyle commercial composition pairing beverage and graphic apparel.",
+      id: "Komposisi komersial bergaya bersih memadukan minuman kafe dan produk apparel."
+    },
+    igUrl: "https://www.instagram.com/aftereatsleep/p/BLD2IwyjqD7/"
+  },
+  {
+    src: "assets/images/event-wsatcc-concert.png",
+    category: "event",
+    catLabel: { en: "Portrait & Event", id: "Potret & Acara" },
+    title: { en: "WSATCC Live Stage Concert", id: "Konser Live WSATCC" },
+    desc: {
+      en: "Wide-angle live music photography capturing dramatic stage lighting.",
+      id: "Dokumentasi konser musik live dengan pencahayaan panggung dramatis."
+    },
+    igUrl: "https://www.instagram.com/aftereatsleep/p/BMIv9s-DbM6/"
+  },
+  {
+    src: "assets/images/portrait-cafe-window.png",
+    category: "event",
+    catLabel: { en: "Portrait & Event", id: "Potret & Acara" },
+    title: { en: "Cafe Window Editorial Portrait", id: "Potret Editorial Kaca Kafe" },
+    desc: {
+      en: "Candid reflection portrait framed naturally through cafe glass.",
+      id: "Potret candid bernuansa editorial melalui refleksi jendela kafe."
+    },
+    igUrl: "https://www.instagram.com/aftereatsleep/p/BSdob8Vjms-/"
+  },
+  {
+    src: "assets/images/wedding-golden-hour.png",
+    category: "wedding",
+    catLabel: { en: "Wedding", id: "Pernikahan" },
+    title: { en: "Golden Hour Prewedding", id: "Prewedding Golden Hour" },
+    desc: {
+      en: "Warm backlit outdoor couple portrait in natural meadow light.",
+      id: "Potret pasangan luar ruangan dengan cahaya keemasan alami."
+    },
+    igUrl: "https://www.instagram.com/aftereatsleep/p/B33mBGPAUhn/"
+  },
+  {
+    src: "assets/images/travel-bali-architecture.png",
+    category: "travel",
+    catLabel: { en: "Travel & Editorial", id: "Travel & Editorial" },
+    title: { en: "Bajra Sandhi Monument — Bali", id: "Monumen Bajra Sandhi — Bali" },
+    desc: {
+      en: "Symmetrical architectural editorial shot framed by tropical foliage.",
+      id: "Foto arsitektur simetris bernuansa editorial di Denpasar, Bali."
+    },
+    igUrl: "https://www.instagram.com/aftereatsleep/p/BTk9C5bDlFd/"
+  }
+];
+
+const translations = {
+  en: {
+    nav_work: "Work",
+    nav_data: "Data & Cases",
+    nav_video: "Video",
+    nav_services: "Services",
+    nav_contact: "Contact",
+    nav_hire: "Hire Me",
+    hero_badge: "Available for Remote Work • GMT+7 (Flexible Hours)",
+    hero_title: "Visual Storytelling Meets <em>Structured Data</em>.",
+    hero_sub:
+      "I combine <strong>10+ years of photography &amp; videography</strong> with <strong>5+ years of government statistical data management</strong> at Dinas Kominfo Sumsel. From commercial food visuals and video editing to structured reports, virtual assistance, and remote outreach—I deliver accurate, deadline-driven work asynchronously worldwide.",
+    hero_btn_work: "Explore Selected Work",
+    hero_btn_contact: "Get in Touch",
+    hero_img_tag: "Featured Commercial Shot",
+    hero_img_cap: "Barista Espresso Macro — Specialty Coffee Series",
+    metric_1: "Years in Photography & Video",
+    metric_2: "Statistical Tables Processed",
+    metric_3: "EF SET Certified English",
+    metric_4: "Full-Time, Retainer & Project",
+    work_eyebrow: "CURATED FROM @AFTEREATSLEEP",
+    work_title: "Selected Visual Works",
+    filter_all: "All",
+    filter_food: "Food & Commercial",
+    filter_event: "Portrait & Event",
+    filter_wedding: "Wedding",
+    filter_travel: "Travel & Editorial",
+    feat_eyebrow: "DATA & COMMERCIAL IMPACT",
+    feat_title: "Publications, Data & Brand Work",
+    case1_badge: "Digital Publication & Layout",
+    case1_desc:
+      "Designed and published a complete government statistical digital book for Dinas Kominfo Provinsi Sumatera Selatan, featuring custom chapter covers, visual summaries, and structured, reader-friendly layouts.",
+    case1_meta: "End-to-end layout & visual structuring",
+    case1_link: "View Digital Book →",
+    case2_badge: "Data Operations & Accuracy",
+    case2_title: "Sectoral Statistics Portal",
+    case2_desc:
+      "Processed and converted 1,000+ official statistical tables from raw PDF reports into clean, editable spreadsheets, while managing recurring monthly sectoral data updates with consistent accuracy.",
+    case2_meta: "Dinas Kominfo Provinsi Sumatera Selatan (2021 – Present)",
+    case2_status: "Public Sector Experience",
+    case3_badge: "Commercial F&B Photography",
+    case3_desc:
+      "Produced appetizing, brand-aligned commercial food photography for local F&B merchants and digital delivery menus, alongside specialty coffee and cafe campaigns such as Kopi Pulang and Pitstop.",
+    case3_meta: "Client-facing production & delivery",
+    case3_link: "Explore @aftereatsleep →",
+    vid_eyebrow: "MOTION & FILM EDITING",
+    vid_title: "Selected Video Reels & Trailers",
+    vid_all: "All Reels on Instagram →",
+    vid1_desc: "Cinematic pacing, color grading, and music-synced storytelling.",
+    vid2_desc: "Atmospheric outdoor cinematography and emotional short-form cut.",
+    vid3_desc: "Travel narrative editing built for engagement and rhythm.",
+    srv_eyebrow: "HOW WE CAN WORK TOGETHER",
+    srv_title: "Remote Roles & Services",
+    srv1_title: "Data Visualization, Infographics & Video",
+    srv1_desc:
+      "Turning reports, spreadsheets, and brand briefs into clean infographics, digital books, motion graphics, and engaging short/long-form video edits.",
+    srv2_title: "Virtual Assistant, Data Ops & Chat Support",
+    srv2_desc:
+      "High-accuracy data entry, PDF-to-Excel conversion, database cleaning, Notion/Google Workspace organization, and responsive non-voice customer support.",
+    srv3_title: "Sales Support, Lead Research & Outreach",
+    srv3_desc:
+      "Building clean prospect lists, enriching spreadsheets, managing chat-based appointment setting, and coordinating client inquiries smoothly.",
+    cred_edu_label: "Education:",
+    cred_edu_val: "Bachelor of Public Administration, Sriwijaya University (2009–2016)",
+    cred_lang_label: "English Certification:",
+    cnt_eyebrow: "LET’S COLLABORATE",
+    cnt_title: "Ready for your next remote project or team role.",
+    cnt_sub:
+      "Based in Palembang, Indonesia (GMT+7 / WIB) and flexible across international time zones. Reach out directly via email or Instagram.",
+    cnt_copy: "Copy Email",
+    footer_rights: "Built for remote opportunities worldwide.",
+    lb_open_ig: "Open on Instagram ↗",
+    toast_copied: "Email copied to clipboard!"
+  },
+  id: {
+    nav_work: "Karya",
+    nav_data: "Data & Publikasi",
+    nav_video: "Video",
+    nav_services: "Layanan",
+    nav_contact: "Kontak",
+    nav_hire: "Hubungi Saya",
+    hero_badge: "Tersedia untuk Kerja Remote • WIB / GMT+7 (Jam Fleksibel)",
+    hero_title: "Cerita Visual yang Bertemu <em>Ketepatan Data</em>.",
+    hero_sub:
+      "Saya memadukan <strong>10+ tahun pengalaman fotografi &amp; videografi</strong> dengan <strong>5+ tahun pengelolaan data statistik pemerintahan</strong> di Dinas Kominfo Sumsel. Mulai dari foto komersial &amp; video editing hingga publikasi data, virtual assistant, dan sales outreach—siap bekerja remote secara akurat dan tepat waktu.",
+    hero_btn_work: "Lihat Karya Pilihan",
+    hero_btn_contact: "Hubungi Saya",
+    hero_img_tag: "Karya Komersial Pilihan",
+    hero_img_cap: "Barista Espresso Macro — Seri Kopi Spesialti",
+    metric_1: "Tahun di Fotografi & Video",
+    metric_2: "Tabel Statistik Terolah",
+    metric_3: "Sertifikat Inggris EF SET",
+    metric_4: "Full-Time, Retainer & Proyek",
+    work_eyebrow: "KURASI DARI @AFTEREATSLEEP",
+    work_title: "Karya Visual Pilihan",
+    filter_all: "Semua",
+    filter_food: "Kuliner & Komersial",
+    filter_event: "Potret & Acara",
+    filter_wedding: "Pernikahan",
+    filter_travel: "Travel & Editorial",
+    feat_eyebrow: "DAMPAK DATA & KOMERSIAL",
+    feat_title: "Publikasi, Data & Proyek Brand",
+    case1_badge: "Publikasi Digital & Tata Letak",
+    case1_desc:
+      "Merancang dan menerbitkan buku statistik digital resmi untuk Dinas Kominfo Provinsi Sumatera Selatan lengkap dengan desain sampul bab khusus, ringkasan visual, dan tata letak yang rapi.",
+    case1_meta: "Tata letak menyeluruh & struktur visual",
+    case1_link: "Lihat Buku Digital →",
+    case2_badge: "Operasional Data & Akurasi",
+    case2_title: "Portal Data Statistik Sektoral",
+    case2_desc:
+      "Mengolah dan mengonversi 1.000+ tabel statistik resmi dari laporan PDF mentah ke format spreadsheet terstruktur, serta mengelola pembaruan data bulanan pada portal web secara akurat.",
+    case2_meta: "Dinas Kominfo Provinsi Sumatera Selatan (2021 – Sekarang)",
+    case2_status: "Pengalaman Instansi Pemerintah",
+    case3_badge: "Fotografi Kuliner Komersial",
+    case3_desc:
+      "Memproduksi foto makanan komersial yang menggugah selera untuk merchant F&B lokal dan menu digital, serta kampanye kopi spesialti & kafe seperti Kopi Pulang dan Pitstop.",
+    case3_meta: "Produksi visual & penanganan klien",
+    case3_link: "Lihat @aftereatsleep →",
+    vid_eyebrow: "MOTION & EDITING VIDEO",
+    vid_title: "Pilihan Video Reels & Trailer",
+    vid_all: "Semua Reels di Instagram →",
+    vid1_desc: "Pacing sinematik, color grading, dan alur cerita sinkron musik.",
+    vid2_desc: "Sinematografi luar ruangan yang atmosferik dengan potongan ritmis.",
+    vid3_desc: "Editing naratif perjalanan yang rapi dan menarik ditonton.",
+    srv_eyebrow: "CARA KITA BEKERJA SAMA",
+    srv_title: "Posisi Remote & Layanan",
+    srv1_title: "Visualisasi Data, Infografis & Video",
+    srv1_desc:
+      "Mengubah laporan, spreadsheet, dan brief brand menjadi infografis bersih, buku digital, motion graphics, serta video pendek maupun panjang.",
+    srv2_title: "Virtual Assistant, Data Ops & Chat Support",
+    srv2_desc:
+      "Data entry akurat, konversi PDF ke Excel, pembersihan database, pengelolaan Notion & Google Workspace, serta layanan pelanggan berbasis chat/email.",
+    srv3_title: "Sales Support, Riset Prospek & Outreach",
+    srv3_desc:
+      "Menyusun daftar prospek rapi, memperkaya data spreadsheet, menangani appointment setting berbasis chat, dan koordinasi klien.",
+    cred_edu_label: "Pendidikan:",
+    cred_edu_val: "S1 Administrasi Publik, Universitas Sriwijaya (2009–2016)",
+    cred_lang_label: "Sertifikasi Bahasa Inggris:",
+    cnt_eyebrow: "MARI BERKOLABORASI",
+    cnt_title: "Siap berkontribusi untuk tim atau proyek remote Anda.",
+    cnt_sub:
+      "Berdomisili di Palembang, Indonesia (WIB / GMT+7) dan fleksibel mengikuti zona waktu internasional. Hubungi langsung lewat email atau Instagram.",
+    cnt_copy: "Salin Email",
+    footer_rights: "Dibangun untuk kolaborasi kerja remote global & lokal.",
+    lb_open_ig: "Buka di Instagram ↗",
+    toast_copied: "Email berhasil disalin!"
+  }
+};
+
+let currentLang = "en";
+let currentFilter = "all";
+
+const galleryGrid = document.getElementById("galleryGrid");
+const lightbox = document.getElementById("lightbox");
+const lightboxImg = document.getElementById("lightboxImg");
+const lightboxCat = document.getElementById("lightboxCat");
+const lightboxTitle = document.getElementById("lightboxTitle");
+const lightboxDesc = document.getElementById("lightboxDesc");
+const lightboxLink = document.getElementById("lightboxLink");
+
+function renderGallery() {
+  const filtered =
+    currentFilter === "all"
+      ? portfolioItems
+      : portfolioItems.filter((item) => item.category === currentFilter);
+
+  galleryGrid.innerHTML = filtered
+    .map(
+      (item, idx) => `
+      <article class="gallery-card" data-index="${portfolioItems.indexOf(item)}" tabindex="0" role="button" aria-label="${item.title[currentLang]}">
+        <div class="gallery-thumb">
+          <img src="${item.src}" alt="${item.title[currentLang]}" loading="lazy" />
+        </div>
+        <div class="gallery-body">
+          <span class="tag">${item.catLabel[currentLang]}</span>
+          <h3>${item.title[currentLang]}</h3>
+          <p>${item.desc[currentLang]}</p>
+        </div>
+      </article>
+    `
+    )
+    .join("");
+
+  document.querySelectorAll(".gallery-card").forEach((card) => {
+    const open = () => openLightbox(Number(card.dataset.index));
+    card.addEventListener("click", open);
+    card.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        open();
+      }
+    });
+  });
+}
+
+function openLightbox(index) {
+  const item = portfolioItems[index];
+  if (!item) return;
+  lightboxImg.src = item.src;
+  lightboxImg.alt = item.title[currentLang];
+  lightboxCat.textContent = item.catLabel[currentLang];
+  lightboxTitle.textContent = item.title[currentLang];
+  lightboxDesc.textContent = item.desc[currentLang];
+  lightboxLink.href = item.igUrl;
+  lightbox.classList.add("open");
+  lightbox.setAttribute("aria-hidden", "false");
+  document.body.style.overflow = "hidden";
+}
+
+function closeLightbox() {
+  lightbox.classList.remove("open");
+  lightbox.setAttribute("aria-hidden", "true");
+  document.body.style.overflow = "";
+}
+
+function applyLanguage(lang) {
+  currentLang = lang;
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-i18n]").forEach((el) => {
+    const key = el.getAttribute("data-i18n");
+    if (translations[lang][key]) {
+      el.innerHTML = translations[lang][key];
+    }
+  });
+  document.querySelectorAll(".lang-btn").forEach((btn) => {
+    btn.classList.toggle("active", btn.dataset.lang === lang);
+  });
+  renderGallery();
+}
+
+document.querySelectorAll(".lang-btn").forEach((btn) => {
+  btn.addEventListener("click", () => applyLanguage(btn.dataset.lang));
+});
+
+document.querySelectorAll(".filter-btn").forEach((btn) => {
+  btn.addEventListener("click", () => {
+    currentFilter = btn.dataset.filter;
+    document.querySelectorAll(".filter-btn").forEach((b) => b.classList.remove("active"));
+    btn.classList.add("active");
+    renderGallery();
+  });
+});
+
+document.getElementById("lightboxClose").addEventListener("click", closeLightbox);
+lightbox.addEventListener("click", (e) => {
+  if (e.target === lightbox) closeLightbox();
+});
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && lightbox.classList.contains("open")) closeLightbox();
+});
+
+const toast = document.getElementById("toast");
+let toastTimer;
+document.getElementById("copyEmailBtn").addEventListener("click", async () => {
+  try {
+    await navigator.clipboard.writeText("hidayatmubtadiin@gmail.com");
+    toast.textContent = translations[currentLang].toast_copied;
+    toast.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove("show"), 2400);
+  } catch {
+    window.location.href = "mailto:hidayatmubtadiin@gmail.com";
+  }
+});
+
+document.getElementById("year").textContent = new Date().getFullYear();
+applyLanguage("en");

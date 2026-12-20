@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hidayatul — Visual Storyteller, Data Visualization &amp; Remote Specialist</title>
+  <meta name="description" content="Portfolio of Hidayatul: 10+ years in commercial photography &amp; video editing combined with 5+ years in statistical data management and digital publications. Available for remote work." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">HIDAYATUL<span class="dot">.</span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#work" data-i18n="nav_work">Work</a>
+        <a href="#featured" data-i18n="nav_data">Data &amp; Cases</a>
+        <a href="#video" data-i18n="nav_video">Video</a>
+        <a href="#services" data-i18n="nav_services">Services</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="id">ID</button>
+        </div>
+        <a href="#contact" class="btn btn-primary btn-sm" data-i18n="nav_hire">Hire Me</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span data-i18n="hero_badge">Available for Remote Work &bull; GMT+7 (Flexible Hours)</span>
+          </div>
+          <h1 data-i18n="hero_title">Visual Storytelling Meets <em>Structured Data</em>.</h1>
+          <p class="hero-lead" data-i18n="hero_sub">
+            I combine <strong>10+ years of photography &amp; videography</strong> with <strong>5+ years of government statistical data management</strong> at Dinas Kominfo Sumsel. From commercial food visuals and video editing to structured reports, virtual assistance, and remote outreach&mdash;I deliver accurate, deadline-driven work asynchronously worldwide.
+          </p>
+          <div class="hero-cta">
+            <a href="#work" class="btn btn-primary" data-i18n="hero_btn_work">Explore Selected Work</a>
+            <a href="#contact" class="btn btn-outline" data-i18n="hero_btn_contact">Get in Touch</a>
+          </div>
+        </div>
+
+        <div class="hero-feature">
+          <div class="hero-photo-frame">
+            <img src="assets/images/food-espresso-tamping.png" alt="Commercial espresso photography by Hidayatul" />
+            <div class="hero-photo-caption">
+              <span class="tag" data-i18n="hero_img_tag">Featured Commercial Shot</span>
+              <p data-i18n="hero_img_cap">Barista Espresso Macro &mdash; Specialty Coffee Series</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Proof / Metrics Strip -->
+      <div class="container">
+        <div class="metrics-strip">
+          <div class="metric-item">
+            <span class="metric-value">10+</span>
+            <span class="metric-label" data-i18n="metric_1">Years in Photography &amp; Video</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">1,000+</span>
+            <span class="metric-label" data-i18n="metric_2">Statistical Tables Processed</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">B2</span>
+            <span class="metric-label" data-i18n="metric_3">EF SET Certified English</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-value">Remote</span>
+            <span class="metric-label" data-i18n="metric_4">Full-Time, Retainer &amp; Project</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Curated Photography Gallery -->
+    <section id="work" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow" data-i18n="work_eyebrow">CURATED FROM @AFTEREATSLEEP</p>
+            <h2 data-i18n="work_title">Selected Visual Works</h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Portfolio categories">
+            <button type="button" class="filter-btn active" data-filter="all" data-i18n="filter_all">All</button>
+            <button type="button" class="filter-btn" data-filter="food" data-i18n="filter_food">Food &amp; Commercial</button>
+            <button type="button" class="filter-btn" data-filter="event" data-i18n="filter_event">Portrait &amp; Event</button>
+            <button type="button" class="filter-btn" data-filter="wedding" data-i18n="filter_wedding">Wedding</button>
+            <button type="button" class="filter-btn" data-filter="travel" data-i18n="filter_travel">Travel &amp; Editorial</button>
+          </div>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <!-- Cards populated cleanly via script.js for filtering, bilingual text, and lightbox -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Data, Publications & Commercial Highlights -->
+    <section id="featured" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow" data-i18n="feat_eyebrow">DATA &amp; COMMERCIAL IMPACT</p>
+            <h2 data-i18n="feat_title">Publications, Data &amp; Brand Work</h2>
+          </div>
+        </div>
+
+        <div class="cases-grid">
+          <article class="case-card">
+            <span class="case-badge" data-i18n="case1_badge">Digital Publication &amp; Layout</span>
+            <h3>Buku Satu Data</h3>
+            <p data-i18n="case1_desc">
+              Designed and published a complete government statistical digital book for Dinas Kominfo Provinsi Sumatera Selatan, featuring custom chapter covers, visual summaries, and structured, reader-friendly layouts.
+            </p>
+            <ul class="case-meta">
+              <li>Canva &bull; Photoshop &bull; Excel</li>
+              <li data-i18n="case1_meta">End-to-end layout &amp; visual structuring</li>
+            </ul>
+            <a href="https://bit.ly/4jqU66M" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="case1_link">
+              View Digital Book &rarr;
+            </a>
+          </article>
+
+          <article class="case-card">
+            <span class="case-badge" data-i18n="case2_badge">Data Operations &amp; Accuracy</span>
+            <h3 data-i18n="case2_title">Sectoral Statistics Portal</h3>
+            <p data-i18n="case2_desc">
+              Processed and converted 1,000+ official statistical tables from raw PDF reports into clean, editable spreadsheets, while managing recurring monthly sectoral data updates with consistent accuracy.
+            </p>
+            <ul class="case-meta">
+              <li>Excel &bull; Google Sheets &bull; Web Portal</li>
+              <li data-i18n="case2_meta">Dinas Kominfo Provinsi Sumatera Selatan (2021 &ndash; Present)</li>
+            </ul>
+            <span class="case-status" data-i18n="case2_status">Public Sector Experience</span>
+          </article>
+
+          <article class="case-card">
+            <span class="case-badge" data-i18n="case3_badge">Commercial F&amp;B Photography</span>
+            <h3>GrabFood Palembang by miraa</h3>
+            <p data-i18n="case3_desc">
+              Produced appetizing, brand-aligned commercial food photography for local F&amp;B merchants and digital delivery menus, alongside specialty coffee and cafe campaigns such as Kopi Pulang and Pitstop.
+            </p>
+            <ul class="case-meta">
+              <li>Commercial Food &bull; Retouching &bull; Styling</li>
+              <li data-i18n="case3_meta">Client-facing production &amp; delivery</li>
+            </ul>
+            <a href="https://www.instagram.com/aftereatsleep/" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="case3_link">
+              Explore @aftereatsleep &rarr;
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video & Reels Section -->
+    <section id="video" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow" data-i18n="vid_eyebrow">MOTION &amp; FILM EDITING</p>
+            <h2 data-i18n="vid_title">Selected Video Reels &amp; Trailers</h2>
+          </div>
+          <a href="https://www.instagram.com/aftereatsleep/reels/" target="_blank" rel="noopener noreferrer" class="text-link" data-i18n="vid_all">
+            All Reels on Instagram &rarr;
+          </a>
+        </div>
+
+        <div class="video-grid">
+          <a class="video-card" href="https://www.instagram.com/aftereatsleep/reel/Blbw6qbFX-t/" target="_blank" rel="noopener noreferrer">
+            <div class="video-thumb">
+              <img src="assets/images/wedding-golden-hour.png" alt="Wedding Highlight Trailer" />
+              <span class="play-badge">&#9654;</span>
+            </div>
+            <div class="video-info">
+              <span class="tag">Wedding Trailer</span>
+              <h3>Desilia &amp; Fajar &mdash; Highlight Reel</h3>
+              <p data-i18n="vid1_desc">Cinematic pacing, color grading, and music-synced storytelling.</p>
+            </div>
+          </a>
+
+          <a class="video-card" href="https://www.instagram.com/aftereatsleep/reel/BlZKHeynQXD/" target="_blank" rel="noopener noreferrer">
+            <div class="video-thumb">
+              <img src="assets/images/travel-bali-architecture.png" alt="Coastal Prewedding Film" />
+              <span class="play-badge">&#9654;</span>
+            </div>
+            <div class="video-info">
+              <span class="tag">Short Film</span>
+              <h3>Rio &amp; Tiara &mdash; Coastal Film</h3>
+              <p data-i18n="vid2_desc">Atmospheric outdoor cinematography and emotional short-form cut.</p>
+            </div>
+          </a>
+
+          <a class="video-card" href="https://www.instagram.com/aftereatsleep/reel/BYFvyTADuXg/" target="_blank" rel="noopener noreferrer">
+            <div class="video-thumb">
+              <img src="assets/images/portrait-cafe-window.png" alt="Couple Travel Film" />
+              <span class="play-badge">&#9654;</span>
+            </div>
+            <div class="video-info">
+              <span class="tag">Travel &amp; Story</span>
+              <h3>Windy &amp; Ikhsan &mdash; Couple Travel Film</h3>
+              <p data-i18n="vid3_desc">Travel narrative editing built for engagement and rhythm.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services / Remote Roles -->
+    <section id="services" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow" data-i18n="srv_eyebrow">HOW WE CAN WORK TOGETHER</p>
+            <h2 data-i18n="srv_title">Remote Roles &amp; Services</h2>
+          </div>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <span class="service-num">01</span>
+            <h3 data-i18n="srv1_title">Data Visualization, Infographics &amp; Video</h3>
+            <p data-i18n="srv1_desc">
+              Turning reports, spreadsheets, and brand briefs into clean infographics, digital books, motion graphics, and engaging short/long-form video edits.
+            </p>
+            <div class="pill-list">
+              <span>Premiere Pro</span><span>After Effects</span><span>CapCut</span><span>Photoshop</span><span>Canva</span>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <span class="service-num">02</span>
+            <h3 data-i18n="srv2_title">Virtual Assistant, Data Ops &amp; Chat Support</h3>
+            <p data-i18n="srv2_desc">
+              High-accuracy data entry, PDF-to-Excel conversion, database cleaning, Notion/Google Workspace organization, and responsive non-voice customer support.
+            </p>
+            <div class="pill-list">
+              <span>Excel</span><span>Google Sheets</span><span>Notion</span><span>Google Workspace</span><span>Data Cleaning</span>
+            </div>
+          </div>
+
+          <div class="service-card">
+            <span class="service-num">03</span>
+            <h3 data-i18n="srv3_title">Sales Support, Lead Research &amp; Outreach</h3>
+            <p data-i18n="srv3_desc">
+              Building clean prospect lists, enriching spreadsheets, managing chat-based appointment setting, and coordinating client inquiries smoothly.
+            </p>
+            <div class="pill-list">
+              <span>Lead Research</span><span>Appointment Setting</span><span>Client Handling</span><span>CRM Hygiene</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Credentials Strip -->
+        <div class="credentials-bar">
+          <div>
+            <strong data-i18n="cred_edu_label">Education:</strong>
+            <span data-i18n="cred_edu_val">Bachelor of Public Administration, Sriwijaya University (2009&ndash;2016)</span>
+          </div>
+          <div>
+            <strong data-i18n="cred_lang_label">English Certification:</strong>
+            <a href="https://cert.efset.org/en/akztfE" target="_blank" rel="noopener noreferrer">EF SET B2 Certificate &nearr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+      <div class="container contact-box">
+        <div>
+          <p class="eyebrow" data-i18n="cnt_eyebrow">LET&rsquo;S COLLABORATE</p>
+          <h2 data-i18n="cnt_title">Ready for your next remote project or team role.</h2>
+          <p class="contact-sub" data-i18n="cnt_sub">
+            Based in Palembang, Indonesia (GMT+7 / WIB) and flexible across international time zones. Reach out directly via email or Instagram.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a href="mailto:hidayatmubtadiin@gmail.com" class="btn btn-primary">hidayatmubtadiin@gmail.com</a>
+          <button type="button" class="btn btn-outline" id="copyEmailBtn" data-i18n="cnt_copy">Copy Email</button>
+          <a href="https://www.instagram.com/aftereatsleep/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Instagram @aftereatsleep</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Hidayatul. <span data-i18n="footer_rights">Built for remote opportunities worldwide.</span></p>
+      <div class="footer-links">
+        <a href="https://bit.ly/4jqU66M" target="_blank" rel="noopener noreferrer">Buku Satu Data</a>
+        <a href="https://cert.efset.org/en/akztfE" target="_blank" rel="noopener noreferrer">EF SET B2</a>
+        <a href="https://www.instagram.com/aftereatsleep/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+    <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close preview">&times;</button>
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-meta">
+        <div>
+          <span class="tag" id="lightboxCat"></span>
+          <h3 id="lightboxTitle"></h3>
+          <p id="lightboxDesc"></p>
+        </div>
+        <a id="lightboxLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" data-i18n="lb_open_ig">Open on Instagram &nearr;</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
