@@ -648,180 +648,106 @@ const videoItems = [
 const translations = {
   en: {
     nav_work: "Work",
-    nav_couples: "Couple Stories",
-    nav_data: "Data & Cases",
+    nav_couples: "Stories",
     nav_video: "Video",
-    nav_services: "Services",
-    nav_contact: "Contact",
+    nav_about: "About",
     nav_hire: "Hire Me",
-    hero_badge: "Available for Remote Work • GMT+7 (Flexible Hours)",
+    hero_badge: "Available for Remote Work · GMT+7",
     hero_title: "Visual Storytelling Meets <em>Structured Data</em>.",
     hero_sub:
-      "I combine <strong>10+ years of photography &amp; videography</strong> with <strong>5+ years of government statistical data management</strong> at Dinas Kominfo Sumsel. From commercial food visuals and video editing to structured reports, virtual assistance, and remote outreach—I deliver accurate, deadline-driven work asynchronously worldwide.",
-    hero_btn_work: "Explore Selected Work",
-    hero_btn_contact: "Get in Touch",
-    hero_img_tag: "Featured Commercial Shot",
-    hero_img_cap: "Barista Espresso Macro — Specialty Coffee Series",
-    metric_1: "Years in Photography & Video",
-    metric_2: "Statistical Tables Processed",
-    metric_3: "EF SET Certified English",
-    metric_4: "Full-Time, Retainer & Project",
-    work_eyebrow: "CURATED FROM @AFTEREATSLEEP",
-    work_title: "Selected Visual Works",
+      "10+ years crafting commercial photography &amp; video, paired with 5+ years managing statistical data and digital publications.",
+    hero_btn_work: "View Portfolio",
+    hero_btn_contact: "Contact Me →",
+    metric_1: "Years Visuals",
+    metric_2: "Data Tables",
+    metric_3: "EF SET English",
+    work_eyebrow: "SELECTED PHOTOGRAPHY",
+    work_title: "Visual Archive",
     filter_all: "All (28)",
     filter_coffee: "Coffee & Cafe",
     filter_event: "Portrait & Event",
     filter_wedding: "Wedding",
-    filter_travel: "Travel & Editorial",
-    cpl_eyebrow: "PREWEDDING → WEDDING SERIES",
-    cpl_title: "Featured Couple Stories",
-    cpl_sub:
-      "Complete visual journeys grouped by the same couple—from prewedding and engagement portraits to akad nikah and reception.",
+    filter_travel: "Travel & City",
+    cpl_eyebrow: "PREWEDDING → WEDDING",
+    cpl_title: "Couple Stories",
     cpl_watch_film: "Watch Film ↓",
-    feat_eyebrow: "DATA & COMMERCIAL IMPACT",
-    feat_title: "Publications, Data & Brand Work",
-    case1_badge: "Digital Publication & Layout",
-    case1_desc:
-      "Designed and published a complete government statistical digital book for Dinas Kominfo Provinsi Sumatera Selatan, featuring custom chapter covers, visual summaries, and structured, reader-friendly layouts.",
-    case1_meta: "End-to-end layout & visual structuring",
-    case1_link: "View Digital Book →",
-    case2_badge: "Data Operations & Accuracy",
-    case2_title: "Sectoral Statistics Portal",
-    case2_desc:
-      "Processed and converted 1,000+ official statistical tables from raw PDF reports into clean, editable spreadsheets, while managing recurring monthly sectoral data updates with consistent accuracy.",
-    case2_meta: "Dinas Kominfo Provinsi Sumatera Selatan (2021 – Present)",
-    case2_status: "Public Sector Experience",
-    case3_badge: "Commercial F&B Photography",
-    case3_desc:
-      "Produced appetizing, brand-aligned commercial food photography for local F&B merchants and digital delivery menus, alongside specialty coffee and cafe campaigns such as Kopi Pulang and Pitstop.",
-    case3_meta: "Client-facing production & delivery",
-    case3_link: "Explore @aftereatsleep →",
-    vid_eyebrow: "MOTION & FILM EDITING",
-    vid_title: "Selected Video Reels & Trailers",
-    vid_all: "All Reels on Instagram →",
-    vid_ig_audio: "IG (with audio) ↗",
-    srv_eyebrow: "HOW WE CAN WORK TOGETHER",
-    srv_title: "Remote Roles & Services",
-    role_all: "All Tracks",
-    role_creative: "Creative & Data Viz",
-    role_ops: "VA & Data Ops",
-    role_sales: "Sales & Outreach",
-    srv_inquire: "Inquire for this role →",
+    vid_eyebrow: "MOTION & FILM",
+    vid_title: "Selected Reels",
+    vid_all: "Instagram Reels ↗",
+    vid_ig_audio: "Audio on IG ↗",
+    about_eyebrow: "EXPERIENCE & SERVICES",
+    about_title: "Beyond Photography",
+    hl1_desc: "Digital statistical book layout, custom chapter covers, and visual summaries for Dinas Kominfo Sumsel.",
+    case1_link: "View Digital Book ↗",
+    hl2_title: "1,000+ Data Tables",
+    hl2_desc: "Converted government PDF reports into structured Excel/Sheets and managed monthly sectoral portal updates (2021–Present).",
+    hl3_desc: "Commercial food &amp; coffee photography for GrabFood Palembang by miraa, Kopi Pulang, Roppan, and Tokopi.",
+    srv1_title: "Data Viz, Infographics & Video Editing",
+    srv2_title: "Virtual Assistant, Data Ops & Chat Support",
+    srv3_title: "Sales Support, Lead Research & Outreach",
+    cred_edu_val: "S1 Public Administration, Sriwijaya University",
+    cnt_eyebrow: "LET’S WORK TOGETHER",
+    cnt_title: "Open for remote full-time, retainer & freelance projects.",
+    cnt_copy: "Copy Email",
+    lb_open_ig: "Instagram ↗",
     show_all_works: "Show All 28 Works ↓",
     show_less_works: "Show Curated 9 ↑",
-    cpl_all_tab: "All Couples",
-    srv1_title: "Data Visualization, Infographics & Video",
-    srv1_desc:
-      "Turning reports, spreadsheets, and brand briefs into clean infographics, digital books, motion graphics, and engaging short/long-form video edits.",
-    srv2_title: "Virtual Assistant, Data Ops & Chat Support",
-    srv2_desc:
-      "High-accuracy data entry, PDF-to-Excel conversion, database cleaning, Notion/Google Workspace organization, and responsive non-voice customer support.",
-    srv3_title: "Sales Support, Lead Research & Outreach",
-    srv3_desc:
-      "Building clean prospect lists, enriching spreadsheets, managing chat-based appointment setting, and coordinating client inquiries smoothly.",
-    cred_edu_label: "Education:",
-    cred_edu_val: "Bachelor of Public Administration, Sriwijaya University (2009–2016)",
-    cred_lang_label: "English Certification:",
-    cnt_eyebrow: "LET’S COLLABORATE",
-    cnt_title: "Ready for your next remote project or team role.",
-    cnt_sub:
-      "Based in Palembang, Indonesia (GMT+7 / WIB) and flexible across international time zones. Reach out directly via email or Instagram.",
-    cnt_copy: "Copy Email",
-    footer_rights: "Built for remote opportunities worldwide.",
-    lb_open_ig: "Open on Instagram ↗",
-    toast_copied: "Email copied to clipboard!"
+    toast_copied: "Email copied!"
   },
   id: {
     nav_work: "Karya",
-    nav_couples: "Cerita Pasangan",
-    nav_data: "Data & Publikasi",
+    nav_couples: "Cerita",
     nav_video: "Video",
-    nav_services: "Layanan",
-    nav_contact: "Kontak",
-    nav_hire: "Hubungi Saya",
-    hero_badge: "Tersedia untuk Kerja Remote • WIB / GMT+7 (Jam Fleksibel)",
+    nav_about: "Tentang",
+    nav_hire: "Hubungi",
+    hero_badge: "Tersedia untuk Kerja Remote · WIB (GMT+7)",
     hero_title: "Cerita Visual yang Bertemu <em>Ketepatan Data</em>.",
     hero_sub:
-      "Saya memadukan <strong>10+ tahun pengalaman fotografi &amp; videografi</strong> dengan <strong>5+ tahun pengelolaan data statistik pemerintahan</strong> di Dinas Kominfo Sumsel. Mulai dari foto komersial &amp; video editing hingga publikasi data, virtual assistant, dan sales outreach—siap bekerja remote secara akurat dan tepat waktu.",
-    hero_btn_work: "Lihat Karya Pilihan",
-    hero_btn_contact: "Hubungi Saya",
-    hero_img_tag: "Karya Komersial Pilihan",
-    hero_img_cap: "Barista Espresso Macro — Seri Kopi Spesialti",
-    metric_1: "Tahun di Fotografi & Video",
-    metric_2: "Tabel Statistik Terolah",
-    metric_3: "Sertifikat Inggris EF SET",
-    metric_4: "Full-Time, Retainer & Proyek",
-    work_eyebrow: "KURASI DARI @AFTEREATSLEEP",
-    work_title: "Karya Visual Pilihan",
+      "10+ tahun fotografi &amp; videografi komersial, dipadukan dengan 5+ tahun pengelolaan data statistik dan publikasi digital.",
+    hero_btn_work: "Lihat Portofolio",
+    hero_btn_contact: "Hubungi Saya →",
+    metric_1: "Tahun Visual",
+    metric_2: "Tabel Data",
+    metric_3: "Inggris EF SET",
+    work_eyebrow: "FOTOGRAFI PILIHAN",
+    work_title: "Arsip Visual",
     filter_all: "Semua (28)",
     filter_coffee: "Kopi & Kafe",
     filter_event: "Potret & Acara",
     filter_wedding: "Pernikahan",
-    filter_travel: "Travel & Editorial",
-    cpl_eyebrow: "SERI PREWEDDING → PERNIKAHAN",
-    cpl_title: "Cerita Pasangan Pilihan",
-    cpl_sub:
-      "Perjalanan visual lengkap yang dikelompokkan berdasarkan pasangan yang sama—dari sesi prewedding hingga akad nikah dan resepsi.",
+    filter_travel: "Travel & Kota",
+    cpl_eyebrow: "PREWEDDING → PERNIKAHAN",
+    cpl_title: "Cerita Pasangan",
     cpl_watch_film: "Tonton Film ↓",
-    feat_eyebrow: "DAMPAK DATA & KOMERSIAL",
-    feat_title: "Publikasi, Data & Proyek Brand",
-    case1_badge: "Publikasi Digital & Tata Letak",
-    case1_desc:
-      "Merancang dan menerbitkan buku statistik digital resmi untuk Dinas Kominfo Provinsi Sumatera Selatan lengkap dengan desain sampul bab khusus, ringkasan visual, dan tata letak yang rapi.",
-    case1_meta: "Tata letak menyeluruh & struktur visual",
-    case1_link: "Lihat Buku Digital →",
-    case2_badge: "Operasional Data & Akurasi",
-    case2_title: "Portal Data Statistik Sektoral",
-    case2_desc:
-      "Mengolah dan mengonversi 1.000+ tabel statistik resmi dari laporan PDF mentah ke format spreadsheet terstruktur, serta mengelola pembaruan data bulanan pada portal web secara akurat.",
-    case2_meta: "Dinas Kominfo Provinsi Sumatera Selatan (2021 – Sekarang)",
-    case2_status: "Pengalaman Instansi Pemerintah",
-    case3_badge: "Fotografi Kuliner Komersial",
-    case3_desc:
-      "Memproduksi foto makanan komersial yang menggugah selera untuk merchant F&B lokal dan menu digital, serta kampanye kopi spesialti & kafe seperti Kopi Pulang dan Pitstop.",
-    case3_meta: "Produksi visual & penanganan klien",
-    case3_link: "Lihat @aftereatsleep →",
-    vid_eyebrow: "MOTION & EDITING VIDEO",
-    vid_title: "Pilihan Video Reels & Trailer",
-    vid_all: "Semua Reels di Instagram →",
-    vid_ig_audio: "IG (dengan audio) ↗",
-    srv_eyebrow: "CARA KITA BEKERJA SAMA",
-    srv_title: "Posisi Remote & Layanan",
-    role_all: "Semua Jalur",
-    role_creative: "Kreatif & Data Viz",
-    role_ops: "VA & Data Ops",
-    role_sales: "Sales & Outreach",
-    srv_inquire: "Tanyakan posisi ini →",
+    vid_eyebrow: "MOTION & FILM",
+    vid_title: "Reels Pilihan",
+    vid_all: "Instagram Reels ↗",
+    vid_ig_audio: "Audio di IG ↗",
+    about_eyebrow: "PENGALAMAN & LAYANAN",
+    about_title: "Lebih dari Fotografi",
+    hl1_desc: "Tata letak buku statistik digital, desain sampul bab khusus, dan ringkasan visual untuk Dinas Kominfo Sumsel.",
+    case1_link: "Lihat Buku Digital ↗",
+    hl2_title: "1.000+ Tabel Data",
+    hl2_desc: "Konversi laporan PDF resmi ke Excel/Sheets terstruktur serta pembaruan bulanan portal data sektoral (2021–Sekarang).",
+    hl3_desc: "Fotografi kuliner &amp; kopi komersial untuk GrabFood Palembang by miraa, Kopi Pulang, Roppan, dan Tokopi.",
+    srv1_title: "Visualisasi Data, Infografis & Video",
+    srv2_title: "Virtual Assistant, Data Ops & Chat Support",
+    srv3_title: "Sales Support, Riset Prospek & Outreach",
+    cred_edu_val: "S1 Administrasi Publik, Universitas Sriwijaya",
+    cnt_eyebrow: "MARI BERKOLABORASI",
+    cnt_title: "Terbuka untuk posisi remote full-time, retainer & proyek.",
+    cnt_copy: "Salin Email",
+    lb_open_ig: "Instagram ↗",
     show_all_works: "Lihat Semua 28 Karya ↓",
     show_less_works: "Ringkas ke 9 Pilihan ↑",
-    cpl_all_tab: "Semua Pasangan",
-    srv1_title: "Visualisasi Data, Infografis & Video",
-    srv1_desc:
-      "Mengubah laporan, spreadsheet, dan brief brand menjadi infografis bersih, buku digital, motion graphics, serta video pendek maupun panjang.",
-    srv2_title: "Virtual Assistant, Data Ops & Chat Support",
-    srv2_desc:
-      "Data entry akurat, konversi PDF ke Excel, pembersihan database, pengelolaan Notion & Google Workspace, serta layanan pelanggan berbasis chat/email.",
-    srv3_title: "Sales Support, Riset Prospek & Outreach",
-    srv3_desc:
-      "Menyusun daftar prospek rapi, memperkaya data spreadsheet, menangani appointment setting berbasis chat, dan koordinasi klien.",
-    cred_edu_label: "Pendidikan:",
-    cred_edu_val: "S1 Administrasi Publik, Universitas Sriwijaya (2009–2016)",
-    cred_lang_label: "Sertifikasi Bahasa Inggris:",
-    cnt_eyebrow: "MARI BERKOLABORASI",
-    cnt_title: "Siap berkontribusi untuk tim atau proyek remote Anda.",
-    cnt_sub:
-      "Berdomisili di Palembang, Indonesia (WIB / GMT+7) dan fleksibel mengikuti zona waktu internasional. Hubungi langsung lewat email atau Instagram.",
-    cnt_copy: "Salin Email",
-    footer_rights: "Dibangun untuk kolaborasi kerja remote global & lokal.",
-    lb_open_ig: "Buka di Instagram ↗",
-    toast_copied: "Email berhasil disalin!"
+    toast_copied: "Email disalin!"
   }
 };
 
 let currentLang = "en";
 let currentFilter = "all";
 let showAllGallery = false;
-let currentCoupleTab = "all";
+let currentCoupleTab = 0;
 let currentHeroSlide = 0;
 let heroTimer = null;
 let lightboxList = [];
@@ -896,13 +822,10 @@ function renderGallery() {
     .map(
       (item, idx) => `
       <article class="gallery-card" data-fidx="${idx}" tabindex="0" role="button" aria-label="${item.title[currentLang]}">
-        <div class="gallery-thumb">
-          <img src="${item.src}" alt="${item.title[currentLang]}" loading="lazy" />
-        </div>
-        <div class="gallery-body">
+        <img src="${item.src}" alt="${item.title[currentLang]}" loading="lazy" />
+        <div class="gallery-overlay">
           <span class="tag">${item.catLabel[currentLang]}</span>
           <h3>${item.title[currentLang]}</h3>
-          <p>${item.desc[currentLang]}</p>
         </div>
       </article>
     `
@@ -943,34 +866,27 @@ function renderGallery() {
 function renderCouples() {
   if (!couplesList) return;
   if (coupleTabs) {
-    coupleTabs.innerHTML = [
-      `<button type="button" class="filter-btn${currentCoupleTab === "all" ? " active" : ""}" data-ctab="all">${translations[currentLang].cpl_all_tab}</button>`,
-      ...coupleStories.map(
+    coupleTabs.innerHTML = coupleStories
+      .map(
         (c, i) =>
-          `<button type="button" class="filter-btn${currentCoupleTab === String(i) ? " active" : ""}" data-ctab="${i}">${c.name}</button>`
+          `<button type="button" class="filter-btn${currentCoupleTab === i ? " active" : ""}" data-ctab="${i}">${c.name}</button>`
       )
-    ].join("");
+      .join("");
     coupleTabs.querySelectorAll("[data-ctab]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        currentCoupleTab = btn.dataset.ctab;
+        currentCoupleTab = Number(btn.dataset.ctab);
         renderCouples();
       });
     });
   }
 
-  const visibleCouples =
-    currentCoupleTab === "all"
-      ? coupleStories.map((c, i) => ({ couple: c, cIdx: i }))
-      : [{ couple: coupleStories[Number(currentCoupleTab)], cIdx: Number(currentCoupleTab) }];
-
-  couplesList.innerHTML = visibleCouples
-    .map(
-      ({ couple, cIdx }) => `
+  const couple = coupleStories[currentCoupleTab];
+  couplesList.innerHTML = `
       <article class="couple-album">
         <div class="couple-header">
-          <div class="couple-title-wrap">
+          <div>
             <h3>${couple.name}</h3>
-            <span class="couple-meta">${couple.series[currentLang]} &bull; ${couple.year}</span>
+            <span class="couple-meta">${couple.series[currentLang]} &middot; ${couple.year}</span>
           </div>
           ${
             couple.hasVideo
@@ -982,7 +898,7 @@ function renderCouples() {
           ${couple.photos
             .map(
               (photo, pIdx) => `
-            <div class="couple-photo-card" data-couple="${cIdx}" data-photo="${pIdx}" tabindex="0" role="button" aria-label="${couple.name} - ${photo.stageLabel[currentLang]}">
+            <div class="couple-photo-card" data-photo="${pIdx}" tabindex="0" role="button" aria-label="${couple.name} - ${photo.stageLabel[currentLang]}">
               <img src="${photo.src}" alt="${couple.name} — ${photo.stageLabel[currentLang]}" loading="lazy" />
               <span class="stage-pill ${photo.stageKey === "prewed" ? "stage-prewed" : ""}">${photo.stageLabel[currentLang]}</span>
             </div>
@@ -991,13 +907,10 @@ function renderCouples() {
             .join("")}
         </div>
       </article>
-    `
-    )
-    .join("");
+    `;
 
   couplesList.querySelectorAll(".couple-photo-card").forEach((card) => {
     const open = () => {
-      const couple = coupleStories[Number(card.dataset.couple)];
       const slides = couple.photos.map((photo) => ({
         src: photo.src,
         cat: `${couple.name} • ${photo.stageLabel[currentLang]}`,
@@ -1026,15 +939,13 @@ function renderVideos() {
           <video controls playsinline preload="metadata" poster="${vid.poster}">
             <source src="${vid.src}" type="video/mp4" />
           </video>
-          <span class="video-duration">${vid.duration}</span>
         </div>
         <div class="video-info">
-          <div class="video-info-top">
-            <span class="tag">${vid.tag[currentLang]}</span>
-            <a href="${vid.igUrl}" target="_blank" rel="noopener noreferrer" class="video-ig-link">${translations[currentLang].vid_ig_audio}</a>
+          <div>
+            <span class="tag">${vid.tag[currentLang]} &middot; ${vid.duration}</span>
+            <h3>${vid.title[currentLang]}</h3>
           </div>
-          <h3>${vid.title[currentLang]}</h3>
-          <p>${vid.desc[currentLang]}</p>
+          <a href="${vid.igUrl}" target="_blank" rel="noopener noreferrer" class="video-ig-link">${translations[currentLang].vid_ig_audio}</a>
         </div>
       </article>
     `
@@ -1157,7 +1068,7 @@ lightbox.addEventListener("touchend", (e) => {
 const scrollProgress = document.getElementById("scrollProgress");
 const backToTop = document.getElementById("backToTop");
 const navAnchors = document.querySelectorAll(".nav-links a");
-const trackedSections = ["work", "couples", "featured", "video", "services", "contact"]
+const trackedSections = ["work", "couples", "video", "about", "contact"]
   .map((id) => document.getElementById(id))
   .filter(Boolean);
 
