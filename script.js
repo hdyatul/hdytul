@@ -88,6 +88,61 @@ const portfolioItems = [
     igUrl: "https://www.instagram.com/aftereatsleep/p/BKmQlnJA8xo/"
   },
   {
+    src: "assets/images/coffee-roppan-table.png",
+    category: "coffee",
+    catLabel: { en: "Coffee & Cafe", id: "Kopi & Kafe" },
+    title: { en: "Morning Desk — Roppan Coffee", id: "Meja Pagi — Roppan Coffee" },
+    desc: {
+      en: "Overhead lifestyle flat-lay pairing rosetta latte with iPad, newspaper, and notebook.",
+      id: "Flat-lay gaya hidup memadukan rosetta latte dengan iPad, koran, dan buku catatan."
+    },
+    igUrl: "https://www.instagram.com/p/BGiL3RLnelP/"
+  },
+  {
+    src: "assets/images/coffee-roppan-break.png",
+    category: "coffee",
+    catLabel: { en: "Coffee & Cafe", id: "Kopi & Kafe" },
+    title: { en: "Take a Break — Latte & Pastry", id: "Take a Break — Latte & Pastry" },
+    desc: {
+      en: "Split monochrome flat-lay of red-cup rosetta latte, chocolate pastry, and roasted beans.",
+      id: "Flat-lay monokrom cangkir merah rosetta latte, pastry cokelat, dan biji kopi."
+    },
+    igUrl: "https://www.instagram.com/p/BGh-BD9nei0/"
+  },
+  {
+    src: "assets/images/coffee-tokopi-morning.png",
+    category: "coffee",
+    catLabel: { en: "Coffee & Cafe", id: "Kopi & Kafe" },
+    title: { en: "Tokopi — Morning News & Brew", id: "Tokopi — Koran Pagi & Kopi" },
+    desc: {
+      en: "High-angle flat-lay on geometric chevron table with enamel mugs, snacks, and morning paper.",
+      id: "Flat-lay meja geometris Tokopi dengan mug enamel, camilan, dan koran pagi."
+    },
+    igUrl: "https://www.instagram.com/p/BGkpJQknetk/"
+  },
+  {
+    src: "assets/images/coffee-tokopi-friends.png",
+    category: "coffee",
+    catLabel: { en: "Coffee & Cafe", id: "Kopi & Kafe" },
+    title: { en: "Tokopi — Coffee & Company", id: "Tokopi — Kopi & Kebersamaan" },
+    desc: {
+      en: "Editorial overhead flat-lay of friends sharing black coffee in enamel mugs and compact camera.",
+      id: "Flat-lay editorial menikmati kopi hitam bersama teman di meja khas Tokopi."
+    },
+    igUrl: "https://www.instagram.com/p/BGjzpjIHei-/"
+  },
+  {
+    src: "assets/images/coffee-kopi-pulang-evening.png",
+    category: "coffee",
+    catLabel: { en: "Coffee & Cafe", id: "Kopi & Kafe" },
+    title: { en: "Kopi Pulang — Evening Bar", id: "Kopi Pulang — Suasana Malam" },
+    desc: {
+      en: "Warm candid evening interior of guests seated at the wooden pour-over bar under pendant lamps.",
+      id: "Suasana malam hangat di bar seduh kayu Kopi Pulang di bawah lampu gantung."
+    },
+    igUrl: "https://www.instagram.com/p/BGW2IGrHemr/"
+  },
+  {
     src: "assets/images/event-wsatcc-concert.png",
     category: "event",
     catLabel: { en: "Portrait & Event", id: "Potret & Acara" },
@@ -590,7 +645,7 @@ const translations = {
     metric_4: "Full-Time, Retainer & Project",
     work_eyebrow: "CURATED FROM @AFTEREATSLEEP",
     work_title: "Selected Visual Works",
-    filter_all: "All (23)",
+    filter_all: "All (28)",
     filter_coffee: "Coffee & Cafe",
     filter_event: "Portrait & Event",
     filter_wedding: "Wedding",
@@ -667,7 +722,7 @@ const translations = {
     metric_4: "Full-Time, Retainer & Proyek",
     work_eyebrow: "KURASI DARI @AFTEREATSLEEP",
     work_title: "Karya Visual Pilihan",
-    filter_all: "Semua (23)",
+    filter_all: "Semua (28)",
     filter_coffee: "Kopi & Kafe",
     filter_event: "Potret & Acara",
     filter_wedding: "Pernikahan",
