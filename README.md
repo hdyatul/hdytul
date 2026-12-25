@@ -1,29 +1,25 @@
-# Hidayatul — Portfolio Website (GitHub Pages Ready)
+# Hidayatul — Visual Storyteller & Remote Specialist
 
-Website portofolio 1 halaman (dwibahasa **EN / ID**) yang mengurasi karya terbaik dari `@aftereatsleep`, publikasi **Buku Satu Data**, pengalaman statistik **Dinas Kominfo Sumsel**, dan 3 jalur layanan kerja remote.
+Official portfolio website of **Hidayatul** — combining **10+ years of photography & videography** with **5+ years of government statistical data management and digital publications**.
 
-## Struktur Folder
-- `index.html` — Halaman utama portofolio
-- `styles.css` — Desain editorial gelap responsif (desktop & mobile)
-- `script.js` — Filter kategori galeri, Lightbox preview, dan tombol bahasa `EN / ID`
-- `assets/images/` — 8 foto pilihan dari Instagram `@aftereatsleep` (tersimpan lokal agar tidak pernah putus/expired)
-- `.nojekyll` — Memastikan GitHub Pages langsung menyajikan file statis tanpa proses Jekyll
+**Live Portfolio:** https://hdyatul.github.io/hdytul/
 
-## Cara Publish Gratis ke GitHub Pages (3 Menit)
+---
 
-### Cara Paling Mudah (Lewat Browser, Tanpa Perlu Git CLI)
-1. Login ke **GitHub.com** → klik tombol **+** di kanan atas → **New repository**.
-2. Isi **Repository name**:
-   - Untuk URL singkat `https://USERNAME.github.io` → beri nama persis **`USERNAME.github.io`** (ganti `USERNAME` dengan username GitHub Anda).
-   - Atau beri nama **`portfolio`** (URL akan menjadi `https://USERNAME.github.io/portfolio`).
-3. Pilih **Public**, lalu klik **Create repository**.
-4. Klik tautan **uploading an existing file**.
-5. Buka folder `C:\Users\PC\.gemini\antigravity\scratch\hidayatul-portfolio` di File Explorer, lalu **seret (drag & drop)** semua isinya (`index.html`, `styles.css`, `script.js`, `.nojekyll`, dan folder `assets`) ke halaman GitHub → klik **Commit changes**.
-6. Masuk ke tab **Settings** → menu **Pages** (di sidebar kiri):
-   - **Source:** `Deploy from a branch`
-   - **Branch:** `main` dan folder `/ (root)` → klik **Save**.
-7. Tunggu 1–2 menit lalu refresh halaman Settings → Pages. Link website aktif Anda akan muncul di bagian atas!
+## Highlights
+- **Visual Archive:** Curated commercial coffee & cafe photography, portraits, live events, volunteer documentaries, wedding, and cityscape works.
+- **Couple Stories:** Grouped Prewedding-to-Wedding visual series.
+- **Data Storytelling & Reels:** Vertical 9:16 motion infographic reels translating official statistical releases (BPS & Satu Data Indonesia) alongside short-form wedding and travel films.
+- **Data & Publications:** Featured work on *Buku Satu Data* ([view publication](https://bit.ly/4jqU66M)) and 1,000+ structured statistical tables.
+- **Bilingual Experience:** Instant English (`EN`) and Indonesian (`ID`) language toggle.
 
-## Tips Setelah Online
-- Masukkan link GitHub Pages Anda ke **Bio Instagram `@aftereatsleep`**, **LinkedIn**, dan **6 file CV ATS-friendly** di folder `hidayatul-remote-job-kit`.
-- Jika nanti punya foto GrabFood terbaru atau link Showreel YouTube, cukup kirim ke saya—nanti langsung saya tambahkan ke website ini.
+## Open for Remote Roles
+- **Creative & Data Visualization:** Motion Infographics, Video Editing, Report & E-Book Layout
+- **Virtual Assistant & Data Operations:** Data Entry & Cleaning, PDF-to-Excel/Sheets Conversion, Notion & Google Workspace, Non-Voice Support
+- **Sales Support & Outreach:** Lead Generation, Prospect Research, Chat-Based Appointment Setting
+
+## Credentials & Contact
+- **Location:** Palembang, Indonesia (`GMT+7 / WIB`, flexible across international time zones)
+- **English:** B2 — [EF SET Certificate](https://cert.efset.org/en/akztfE)
+- **Email:** hidayatmubtadiin@gmail.com
+- **Instagram:** [@aftereatsleep](https://www.instagram.com/aftereatsleep/)
